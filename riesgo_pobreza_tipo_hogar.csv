@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Tasa de riesgo de pobreza por tipo de hogar.(9962)</title>
+  <meta name="description" content="INE. Instituto Nacional de Estad&iacute;stica. National Statistics Institute. Spanish Statistical Office. El INE elabora y distribuye estadisticas de Espana. Este servidor contiene: Censos de Poblacion y Viviendas 2001, Informacion general, Productos de difusion, Espana en cifras, Datos coyunturales, Datos municipales, etc.. Q2016.es">
+    <meta name="keywords" content=", Tipo de hogar, Tasa de riesgo de pobreza, Encuesta de Condiciones de Vida (ECV), ECV">
+
+    <script>
+	  var pathJaxi = "/jaxiT3/";
+      var tablaId = 9962;
+      var fechaInicio= "2008-01-01";
+      var fechaFin= "2026-10-01";
+      var idioma = 0;
+      var notas =  4;
+      isLoadData = true;
+      var isMegatabla =false;
+      var sepMil = ".";
+      var sepDec = ",";
+      </script>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<link rel="shortcut icon" href="/menus/img/favicon.ico" type="image/x-icon">
+<link href="/menus/img/favicon.png" rel="apple-touch-icon">
+<link href="/menus/img/apple-touch-icon-57x57-precomposed.png" rel="apple-touch-icon" sizes="57x57">
+<link href="/menus/img/apple-touch-icon-60x60-precomposed.png" rel="apple-touch-icon" sizes="60x60">
+<link href="/menus/img/apple-touch-icon-72x72-precomposed.png" rel="apple-touch-icon" sizes="76x76">
+<link href="/menus/img/apple-touch-icon-76x76-precomposed.png" rel="apple-touch-icon" sizes="76x76">
+<link href="/menus/img/apple-touch-icon-114x114-precomposed.png" rel="apple-touch-icon" sizes="114x114">
+<link href="/menus/img/apple-touch-icon-120x120-precomposed.png" rel="apple-touch-icon" sizes="120x120">
+<link href="/menus/img/apple-touch-icon-144x144-precomposed.png" rel="apple-touch-icon" sizes="144x144">
+<link href="/menus/img/apple-touch-icon-152x152-precomposed.png" rel="apple-touch-icon" sizes="152x152">
+<link href="/menus/img/apple-touch-icon-160x160-precomposed.png" rel="apple-touch-icon" sizes="160x160">
+<link href="/menus/img/apple-touch-icon-180x180-precomposed.png" rel="apple-touch-icon" sizes="180x180">
+<link href="/menus/img/favicon-192x192.png" rel="icon" sizes="192x192">
+<link href="/menus/img/favicon-160x160.png" rel="icon" sizes="160x160">
+<link href="/menus/img/favicon-128x128.png" rel="icon" sizes="128x128">
+<link href="/menus/img/favicon-96x96.png" rel="icon" sizes="96x96">
+<link href="/menus/img/favicon-32x32.png" rel="icon" sizes="32x32">
+<link href="/menus/img/favicon-16x16.png" rel="icon" sizes="16x16">
+<meta property="og:locale" content="es_ES" >
+	<meta property="og:type" content="website">
+<meta property="og:site_name" content="INE">
+<meta property="og:image" content="https://www.ine.es/menus/_b/img/logoINESocial.png">
+<meta property="og:image:secure_url" content="https://www.ine.es/menus/_b/img/logoINESocial.png">
+<meta property="og:image:alt" content="Logo">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="326">
+<meta property="og:image:height" content="126">
+<meta content="True" name="HandheldFriendly">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=yes">
+<meta name="robots" content="index, follow">
+  <script type="text/javascript" src="/jaxiT3/ruxitagentjs_ICA7NVfgqrux_10351261123132658.js" data-dtconfig="app=50b3efb0f7e34fcb|srtbv=4|owasp=1|featureHash=ICA7NVfgqrux|srsr=1000|rdnt=1|uxrgce=1|cuc=c132n50s|mel=100000|expw=1|dpvc=1|lastModification=1797258297023|postfix=c132n50s|tp=500,50,0|srbbv=3|agentUri=/jaxiT3/ruxitagentjs_ICA7NVfgqrux_10351261123132658.js|reportUrl=/jaxiT3/rb_bf23632fbc|rid=RID_975385307|rpid=805306485|domain=ine.es"></script><script type="application/ld+json" id="Organization">
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id" :"https://www.ine.es#Organization",
+    "name": "INE - Instituto Nacional de Estadística",
+    "url": "https://www.ine.es/",
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Madrid, España",
+        "postalCode": "28050",
+        "streetAddress": "Avenida de Manoteras, 50-52"
+    },
+    "contactPoint": [
+        {
+        "@type": "ContactPoint",
+        "contactType" : "Escribir a InfoINE",
+        "url": "https://www.ine.es/infoine/"
+    },
+    {
+        "@type": "ContactPoint",
+        "telephone": "(+34) 91-583-91-00",
+        "faxNumber": "(+34) 91-583-91-58",
+        "contactType" : "Información al público y centralita",
+        "hoursAvailable":[
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "09:00",
+                "closes": "14:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "16:00",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [ "Friday"],
+                "opens": "09:00",
+                "closes": "14:00"            
+            }
+        ]
+    },
+    {
+        "@type": "ContactPoint",
+        "telephone": "(+34) 91-583-94-38",
+        "faxNumber": "(+34) 91-583-45-65",
+        "contactType" : "Librería Índice",
+        "email": "indice@ine.es"
+    },
+    {
+        "@type": "ContactPoint",
+        "telephone": "(+34) 91-583-94-11",
+        "contactType" : "Biblioteca",
+        "email": "biblioteca@ine.es"
+    }
+    ],
+    "logo": [
+        {
+            "@type": "ImageObject",
+            "@id": "https://www.ine.es/#logo",
+            "url": "https://www.ine.es/menus/_b/img/logoINESocial.png",
+            "width": 326,
+            "height": 125,
+            "name": "Logotipo INE (Instituto Nacional de Estadística)"
+        }
+    ],
+    "sameAs": [
+        "https://twitter.com/es_ine",
+        "https://www.youtube.com/@es_ine",
+        "https://www.instagram.com/es_ine_/",
+        "https://es.linkedin.com/company/ine-es"
+    ]
+}
+ 
+</script><script type="application/ld+json" id="WebSite">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://www.ine.es/#WebSite",            
+    "name": "INE - Instituto Nacional de Estadística",
+    "inLanguage": "es",     
+    "headline": "Instituto Nacional de Estadística",
+    "description" : "El INE elabora y distribuye estadisticas de Espana. Este servidor contiene: Censos de Poblacion y Viviendas 2001, Informacion general, Productos de difusion, Espana en cifras, Datos coyunturales, Datos municipales, etc.. Q2016.es",
+    "url": "https://www.ine.es/", 
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ine.es/buscar/searchResults.do?L=1&searchString={query}",
+        "query" : "required",
+        "query-input": "required name=query"
+    }
+}</script>
+<script src="/menus/_b/js/general.js?L=0&fp=0&chars=UTF-8"></script>
+<script src="/menus/_b/js/component/ine.js?L=0"></script>
+<script async src="/menus/js/loading.js"></script>
+<link rel="preload" as="style" media="screen" href="/menus/lib/jquery-ui/1.12.1/jquery-ui.css" onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')"  >
+<noscript>
+	<link rel="stylesheet" media="screen" href="/menus/lib/jquery-ui/1.12.1/jquery-ui.css">	
+	</noscript>
+	
+	<script >
+	var sepMil= ".";
+var sepDec= ",";
+var docIsLoaded=false;
+var HM_Menu_Dir="/menus/";
+var HM_Menu_DirVersion="/menus/_b/";
+var HM_imgDir="/menus/img/";
+var HM_DirJs="/menus/js/";
+var HM_idioma="es";
+var HM_idiomaINE="0";
+var othethickbox="";
+var INE_Servidor="";
+var INE_ServidorAbsoluta="https://www.ine.es";
+var HTMLVersion=5;
+var showBtnAddCesta=false;
+var isIE=false;
+var PLOTLY_FORCE = false;
+var PLOTLY_ENABLED = false;	</script>
+	<script src="/menus/lib/jquery.js"></script>	
+	
+	<script async src="/menus/lib/jquery-ui/1.12.1/jquery-ui.js"></script>
+	<link rel="preload" as="style" href="/menus/_b/css/component/components.css?L=0&amp;cbar=1&amp;fadm=1&amp;ilp=1&amp;pnls=1&amp;smap=1&amp;emap=1&amp;sv=2&amp;tbs=1" onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')">
+<noscript>
+    <link rel="stylesheet" href="/menus/_b/css/component/components.css?L=0&amp;cbar=1&amp;fadm=1&amp;ilp=1&amp;pnls=1&amp;smap=1&amp;emap=1&amp;sv=2&amp;tbs=1">
+</noscript>
+<script defer src="/menus/_b/js/component/components.js?L=0&amp;cbar=1&amp;fadm=1&amp;ilp=1&amp;pnls=1&amp;smap=1&amp;emap=1&amp;sv=2&amp;tbs=1"></script><link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/base.css?vnew=0">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/cabecera_pie.css">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/cabecera_pie_print.css" media="print">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/nav.css">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/nav_print.css" media="print">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/iconos.css"><noscript>
+	<link rel="stylesheet" href="/menus/_b/css/base.css?vnew=0">
+	<link rel="stylesheet" href="/menus/_b/css/cabecera_pie.css">
+	<link rel="stylesheet" href="/menus/_b/css/cabecera_pie_print.css" media="print">
+	<link rel="stylesheet" href="/menus/_b/css/nav.css">
+	<link rel="stylesheet" href="/menus/_b/css/nav_print.css" media="print">
+	<link rel="stylesheet" href="/menus/_b/css/iconos.css">
+</noscript>
+	
+	
+		<script async src="/menus/NC/status.js?L=0"></script>
+	
+	<link rel="stylesheet" href="/menus/lib/jqplot/1.0.9/jquery.jqplot.min.css">
+<script src="/menus/lib/jqplot/1.0.9/jquery.jqplot.min.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.json2.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.barRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.pointLabels.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.categoryAxisRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.logAxisRenderer.js" ></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.cursor.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasTextRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasAxisLabelRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasAxisTickRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.dateAxisRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.highlighter.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasOverlay.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.pieRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.enhancedLegendRenderer.js"></script>	
+	
+	
+	
+	<script async src="/menus/js/cookie.js"></script>
+	
+	<script async src="/menus/plantillas/buscar/js/liveSearch.js" ></script>
+	<script async src="/menus/_b/js/cabecera.js?v=1&qz=0"></script>	
+	<script async src="/ua/urlcorta.js"></script>
+	<script async src="/menus/_b/js/social.js"></script>
+	<script async src="/menus/js/thickboxINE.js"></script>
+	<script>
+var dirPlantilla='/menus//plantillas/jaxiT3/';
+var dirApp='./';
+</script>
+<script src="/menus/js/validators.js"></script>
+<script src="/menus/plantillas/jaxiT3/js/jaxi.js"></script>
+<script src="/menus/plantillas/jaxiT3/js/jaxiT3Json.js"></script><!--[if IE]><script src="/menus/plantillas/jaxiT3/js/excanvas.js"></script><![endif]-->
+<link rel="stylesheet" href="/menus/plantillas/jaxiT3/css/jaxiT3.css"><link rel="stylesheet" href="/menus/css/mapas.css">	
+		
+	
+</head>
+  <body id="t9962">
+    <div class="contenedor">
+	<div class="overlay"></div>
+	<header>
+	
+		 <div class="flex-block-left-auto">
+			<div class="ImagenLogoIne">
+				 <a href="/"><img src="/menus/_b/img/LogoINE.svg" alt="SIGLAS Instituto Nacional de Estadística">
+							
+				</a>
+	
+			</div>
+		
+			<div class="MenuDch">
+				<div class="Menu_idioma">
+					
+<div class="Menu_cabeceraIdioma">
+	<ul class="barraIdiomas">
+	
+		<li class="bordeL idioma">
+			<a href="/jaxiT3/Tabla.htm?t=9962&amp;L=1" title="English Page" lang="en" role="button">English</a>
+		</li>
+	</ul>
+</div>
+				</div>
+	
+					<div  class="capa_Menu_cabeceraBuscador">
+					<form name="Menu_cabeceraBuscador" id="Menu_cabeceraBuscador"
+						  action="/buscar/searchResults.do" accept-charset="UTF-8"
+						  onsubmit="return Buscador_Valida();" method="get" class="">
+						<input tabindex="0" placeholder='Escriba el texto para buscar' aria-label='Escriba el texto para buscar' class="Menu_searchString" id="searchString" name="searchString" value="" autocomplete="off" type="search">
+						<button type="submit" name="Menu_botonBuscador" id="Menu_botonBuscador" aria-label='Acción de buscar en el sitio web'></button>
+						<input name="searchType" id="searchType" value="DEF_SEARCH" type="hidden">
+						<input name="startat" id="startat" value="0" type="hidden">
+						<input name="L" value="0" type="hidden"> </form>
+				</div>
+				
+			</div>
+		
+		</div>
+	</header>
+	
+	
+	<nav aria-label="Menú Principal" class=" main-menu"  >
+	<div>
+		<div class="toggleBtn">
+			<a href="/indiceweb.htm" id="sidebarCollapse" class="btn btn-info no-events" aria-label="Mostrar/ocultar el menú principal de navegación" title="Menú de navegación">
+				<i class="ii ii-bars"></i>
+			</a>
+		<script id="loaderFCPSC">
+			document.head.insertAdjacentHTML("beforeend", `<style id="loaderFCPST">
+				.loaderFCP { background-size: cover; width: 35px; height: 35px; transform: rotate(0deg); animation: rotationLoader 1s linear infinite; display: block; border: 2px solid white; border-radius: 100px; border-color: white white transparent white; }
+				@keyframes rotationLoader { 100% { transform: rotate(360deg); } }
+			</style>`);			document.querySelector(".main-menu .toggleBtn a").onclick=function(){
+				this.children[0].setAttribute("class", "loaderFCP")
+				return false;
+			}
+		</script>
+		
+		<img src="/menus/_b/img/LogoINESiglasMini.svg" class="nav-logo" alt="Instituto Nacional de Estadí­stica">
+		</div>		<div id="sidebarLayer" class="intellimenu-layer" style="display: none;"></div>
+		<ul class="secondList">
+			<li>
+				<a class="tit" href="/dyngs/CEL/index.htm?cid=41" role="button" aria-expanded="false" aria-label="Censo Electoral" target="_blank">Censo Electoral</a></li>
+			<li>
+				<a class="tit" href="https://sede.ine.gob.es" role="button" aria-expanded="false"  aria-label="Sede electrónica" target="_blank" rel="noopener">Sede electrónica</a>
+			</li>			
+			<li class="dropdown">
+				<a id="shareBtn" data-toggle="drop-down" onclick="this.classList.toggle('active')" href="javascript:void(0)" role="button" aria-haspopup="true" aria-expanded="false"  aria-label="Compartir"> 
+					<span class="tit">Compartir</span>
+					<i class="ii ii-share"></i>
+				</a>
+				<ul class="dropdown-menu" title="Lista de redes para compartir página">
+					<li>
+						<a id="shareTwitter" data-social-text="INE. Instituto Nacional de Estadística" data-social-via="es_ine" class="" href="#shareTwitter" target="SocialShared" title="Abre ventana nueva X">
+							<span class="tit">X</span>
+							<i class="ii ii-twitter-x"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareFacebook" data-social-text="INE. Instituto Nacional de Estadística" href="#shareFacebook" target="SocialShared" title="Abre ventana nueva Facebook">
+							<span class="tit">Facebook</span>
+							<i class="ii ii-facebook"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareLinkedin" data-social-text="INE. Instituto Nacional de Estadística" href="#shareLinkedin" target="SocialShared" title="Abre ventana nueva Linkedin">
+							<span class="tit">Linkedin</span>
+							<i class="ii ii-linkedin"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareWhatsapp" data-social-text="INE. Instituto Nacional de Estadística" href="#shareWhatsapp" target="SocialShared" title="Abre ventana nueva WhatsApp">
+							<span class="tit">WhatsApp</span>
+							<i class="ii ii-whatsapp"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareMail" data-social-text="INE. Instituto Nacional de Estadística" href="#shareMail" target="_self" title="Abre ventana nueva">
+							<span class="tit">Correo Electrónico</span>
+							<i class="ii ii-mail"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareClipboard" data-social-text="INE. Instituto Nacional de Estadística" href="#shareClipboard" target="_self" title="Abre ventana nueva">
+							<span class="tit">Copiar al portapapeles</span>
+							<i class="ii ii-copy"></i>
+						</a>
+					</li>
+				</ul>
+			</li>
+			
+		</ul>
+	</div>
+</nav>
+	<main>
+	
+	
+	
+<script src="/menus/plantillas/jaxiT3/js/jaxiTabla.js"></script>
+<script>
+	function UrlCorta_InfoPOST(){
+		const form = document.getElementById("tablaForm");
+		const formData = new FormData(form);
+		const serialized = [];
+		for (const [name, value] of formData.entries()) {
+			serialized.push({ name, value });
+		}
+		return serialized;
+	}
+</script>
+<div class="customBar cbMiga AppToolBarImg2">
+	<div class="group">
+			<nav class="cbMigaTitle" aria-label="">
+				<ul class="miga">
+		<li><a href="/dyngs/INEbase/listaoperaciones.htm">INEbase</a></li><li class='medio'><a href="/dyngs/INEbase/categoria.htm?c=Estadistica_P&cid=1254735976608">Condiciones de vida</a></li><li class='medio'><a href="/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176807&menu=resultados&idp=1254735976608">Encuesta de Condiciones de Vida (ECV)</a></li><li class="medio"><a href="/dynt3/inebase/index.htm?padre=1927&capsel=1927">Resultados nacionales</a>
+						</li>
+					</ul></nav>
+		</div>
+	<div class="group">
+			<a href="/dyngs/INEbase/listaoperaciones.htm">
+						<img src="/menus/img/logoinebase.svg" alt="Inicio Inebase">
+					</a>		
+				</div>
+	</div>
+<br class="limpia">
+   	
+   	<form id="tablaForm" name="tablaForm" action="Datos.htm?t=9962" method="POST"
+      onsubmit="return enviarTabla(event, 'tablaForm',9962, timeOutRequests);" >
+    <input type="hidden" name="isPx" id ="isPx" value="false">
+    <input type="hidden" name="L" value="0">
+    <input type="hidden" name="fromTabla" value="1">
+    <input type="hidden" name="formatoVisible" value="1">
+    <input type="hidden" id="oper" name="oper" value="155">
+         <input type="hidden" id="sel_oper" name="sel_oper" class="input_seleccionados" value="1" >
+      <span class="cab1">Resultados nacionales</span>
+      <span class="cab2">Riesgo de pobreza (renta año anterior a la entrevista)</span>
+        <h1 class="cab3">Tasa de riesgo de pobreza por tipo de hogar.</h1>
+      <div id="capaIconos" class="titulo_detalle ii-group">
+          <span id="tablaDetalle"><strong class="paddingRight">Unidades:</strong>  %</span>
+          <div class="right">
+          	<a role="button" title="Formatos de descarga disponibles" aria-label="Formatos de descarga disponibles" id="btnDescarga" href="dlgExport.htm?t=9962" class="thickbox">
+          		<i class="ii ii-big ii-download ii-circle"></i>
+          	</a>
+           <a role="button" title="Metodología" aria-label="Metodología" href="/dynt3/metadatos/es/RespuestaDatos.htm?oe=30453" target="_blank">
+        	<i class="ii ii-big ii-metadata ii-circle"></i>
+        </a>
+        </div>
+      </div>
+      <ul class="secciones ii-group" role="menu" data-type="list">
+      <li class="empty " role="menuitem">
+        <span role="button" tabindex=0 title="Plegar/Desplegar" class="title titleOpen texto_variables borderSeccion">Seleccione valores a consultar</span>
+        <ul id="variables" class="variables">
+          <li class="empty" id ="tg70264" >
+    <div class="marcoINE">
+		<fieldset>
+			<legend><label for="cri70264">Tipo de hogar</label></legend>
+               <div class="capaSelecBusqueda">
+	               	<label for="busc_70264" class="oculto">Valores que contienen</label>
+	                <input title="Valores que contienen" size="10" type="text" id="busc_70264" name="busc_70264" class="cajaBusquedaVar" value="" >
+	                <button type="button" title="Valores que contienen" onclick="buscar('sel_70264','cri70264',document.forms['tablaForm'].busc_70264.value,'content');">
+	                	<i class="ii ii-small ii-search"></i>
+	                </button>
+            	</div>
+            	<div class="capaSelecTodosNinguno">
+            		<input type="hidden" name="orden_70264" id="orden_70264" >
+	               	<button type="button" class="opcionesvarDer" title="Seleccionar todos" onclick="todos(true,'cri70264','sel_70264');return false;">
+	               		<i class="ii ii-small ii-select-all"></i>
+	               	</button>
+	               	<button type="button" title="Borrar selección" onclick="todos(false,'cri70264','sel_70264');return false;">
+	               		<i class="ii ii-small ii-select-none"></i>
+	               	</button>
+	               	<button type="button" title="Ordenar" onclick="updateSort(this,'#cri'+70264,'#orden_'+70264)">
+	               		<i class="ii ii-small ii-sort-alpha-asc"></i>
+	               	</button>
+					</div>
+
+				<select id="cri70264" name="cri70264" class="cajaVariables jax_SELECT" multiple="multiple" size="8" onchange="cuantos('sel_70264','cri70264');">
+					<option class="jP_0" value="438424" selected="selected">Total</option>
+						<option class="jP_0" value="438425" selected="selected">Hogar unipersonal</option>
+						<option class="jP_0" value="438426" selected="selected">2 adultos sin niños dependientes</option>
+						<option class="jP_0" value="438427" selected="selected">Otros hogares sin niños dependientes</option>
+						<option class="jP_0" value="438428" selected="selected">1 adulto con 1 ó más niños dependientes</option>
+						<option class="jP_0" value="438429" selected="selected">2 adultos con 1 ó más niños dependientes</option>
+						<option class="jP_0" value="438430" selected="selected">Otros hogares con niños dependientes</option>
+						<option class="jP_0" value="438431" selected="selected">No consta</option>
+						</select>
+				<div class="capaClear">
+					<div class="capaSeleccionadosEstado">
+						<span class="paddingRight">Seleccionados:</span><span id="sel_70264">8</span>
+					</div>
+					<div class="capaTotalSeleccionadosEstado">
+						<span class="paddingRight">Total:</span><span id="totalvar70264">8</span>
+					</div>
+				</div>
+			</fieldset>
+		</div>
+</li><li class="empty" id ="tg70265" >
+    <div class="marcoINE">
+		<fieldset>
+			<legend><label for="cri70265">Tasa de riesgo de pobreza</label></legend>
+               <div class="capaSelecBusqueda">
+	               	<label for="busc_70265" class="oculto">Valores que contienen</label>
+	                <input title="Valores que contienen" size="10" type="text" id="busc_70265" name="busc_70265" class="cajaBusquedaVar" value="" >
+	                <button type="button" title="Valores que contienen" onclick="buscar('sel_70265','cri70265',document.forms['tablaForm'].busc_70265.value,'content');">
+	                	<i class="ii ii-small ii-search"></i>
+	                </button>
+            	</div>
+            	<div class="capaSelecTodosNinguno">
+            		<input type="hidden" name="orden_70265" id="orden_70265" >
+	               	<button type="button" class="opcionesvarDer" title="Seleccionar todos" onclick="todos(true,'cri70265','sel_70265');return false;">
+	               		<i class="ii ii-small ii-select-all"></i>
+	               	</button>
+	               	<button type="button" title="Borrar selección" onclick="todos(false,'cri70265','sel_70265');return false;">
+	               		<i class="ii ii-small ii-select-none"></i>
+	               	</button>
+	               	<button type="button" title="Ordenar" onclick="updateSort(this,'#cri'+70265,'#orden_'+70265)">
+	               		<i class="ii ii-small ii-sort-alpha-asc"></i>
+	               	</button>
+					</div>
+
+				<select id="cri70265" name="cri70265" class="cajaVariables jax_SELECT" multiple="multiple" size="8" onchange="cuantos('sel_70265','cri70265');">
+					<option class="jP_0" value="438432" selected="selected">Tasa de riesgo de pobreza (renta del año anterior a la entrevista)</option>
+						<option class="jP_0" value="438433" >Tasa de riesgo de pobreza (con alquiler imputado) (renta del año anterior a la entrevista)</option>
+						</select>
+				<div class="capaClear">
+					<div class="capaSeleccionadosEstado">
+						<span class="paddingRight">Seleccionados:</span><span id="sel_70265">1</span>
+					</div>
+					<div class="capaTotalSeleccionadosEstado">
+						<span class="paddingRight">Total:</span><span id="totalvar70265">2</span>
+					</div>
+				</div>
+			</fieldset>
+		</div>
+</li><!-- <span class="texto_periodos">Seleccione las periodos:</span> -->
+                  <li class="empty" id ="caja_periodo"><div class="marcoINE">
+                        <fieldset>
+                          <legend><label for="periodo">Periodo</label> </legend>
+                                  <div class="capaClear"></div>
+                          <div class="capaSelecBusqueda">
+                            <label for="busc_periodo" class="oculto">Valores que comienzan por...</label>
+                            <input size="10" type="text" id="busc_periodo" name="busc_periodo" class="cajaBusquedaVar" value="" title="Valores que comienzan por...">
+                            <button type="button" title="Valores que comienzan por..." onclick="buscar('sel_periodo','periodo',document.forms['tablaForm'].busc_periodo.value,'content');">
+                            	<i class="ii ii-small ii-search"></i>
+                            </button>
+                          </div>
+                                  <div class="capaSelecTodosNinguno">
+                                    <input type="hidden" name="orden_periodo" id="orden_periodo" value="DESC">
+                                      <button type="button" class="opcionesvarDer" title="Seleccionar todos" onclick="todos(true,'periodo','sel_periodo');return false;">
+                              	<i class="ii ii-small ii-select-all"></i>
+                              </button>
+                            <button type="button" title="Borrar selección" onclick="todos(false,'periodo','sel_periodo');return false;">
+                            	<i class="ii ii-small ii-select-none"></i>
+                            </button>
+                            <button type="button" title="Ordenar" onclick="updateSort(this,'#periodo','#orden_periodo')">
+                            	<i class="ii ii-small ii-sort-alpha-asc"></i>
+                            </button>
+
+                          </div>
+
+                          <select id="periodo" name="periodo" class="cajaVariables "  size="8" multiple="multiple" onchange="cuantos('sel_periodo','periodo');">
+
+                            <option title="2025"
+                                  	 data-order="2025~00001"
+                                  	value="28~2025" selected="selected">2025</option>
+                                  <option title="2024"
+                                   data-order="2024~00001"
+                                  value="28~2024">2024</option>
+                                <option title="2023"
+                                   data-order="2023~00001"
+                                  value="28~2023">2023</option>
+                                <option title="2022"
+                                   data-order="2022~00001"
+                                  value="28~2022">2022</option>
+                                <option title="2021"
+                                   data-order="2021~00001"
+                                  value="28~2021">2021</option>
+                                <option title="2020"
+                                   data-order="2020~00001"
+                                  value="28~2020">2020</option>
+                                <option title="2019"
+                                   data-order="2019~00001"
+                                  value="28~2019">2019</option>
+                                <option title="2018"
+                                   data-order="2018~00001"
+                                  value="28~2018">2018</option>
+                                <option title="2017"
+                                   data-order="2017~00001"
+                                  value="28~2017">2017</option>
+                                <option title="2016"
+                                   data-order="2016~00001"
+                                  value="28~2016">2016</option>
+                                <option title="2015"
+                                   data-order="2015~00001"
+                                  value="28~2015">2015</option>
+                                <option title="2014"
+                                   data-order="2014~00001"
+                                  value="28~2014">2014</option>
+                                <option title="2013"
+                                   data-order="2013~00001"
+                                  value="28~2013">2013</option>
+                                <option title="2012"
+                                   data-order="2012~00001"
+                                  value="28~2012">2012</option>
+                                <option title="2011"
+                                   data-order="2011~00001"
+                                  value="28~2011">2011</option>
+                                <option title="2010"
+                                   data-order="2010~00001"
+                                  value="28~2010">2010</option>
+                                <option title="2009"
+                                   data-order="2009~00001"
+                                  value="28~2009">2009</option>
+                                <option title="2008"
+                                   data-order="2008~00001"
+                                  value="28~2008">2008</option>
+                                </select>
+                                  <div class="capaClear"></div>
+                          <div class="capaSeleccionadosEstado">
+                                    <span>Seleccionados:</span><span id="sel_periodo" class="paddingLeft">1</span>
+                                    <!-- <input type="text" id="sel_70267" name="sel_70267" class="input_seleccionados" readonly size="1" value="0" > -->
+                                </div>
+                                <div class="capaTotalSeleccionadosEstado">
+                                    <span>Total:</span><span id="totalvar_Per" class="paddingLeft">18</span>
+                                  </div>
+                                </fieldset>
+                              </div>
+                    </li>
+
+                </ul>
+      </li>
+
+        <li class="empty " id="capaFormato" role="menuitem">
+              <span role="button" tabindex=0 title="Plegar/Desplegar" class="title titleOpen titulo_formato borderSeccion">
+               Elija forma de presentación de la tabla
+</span>
+               <ul>
+               <li>
+               <ul id="capaFilasColumnas" class="floatLeft">
+               <li>
+                 <table class="formato" title="formato">
+                 <tr>
+                 <th  class='celdacabeceravacia'><button type="button" id="swap" class="btn-swap" title="Intercambiar filas por columnas"><i class="ii ii-small ii-sort"></i></button></th>
+                 <th colspan="3" class="tCL_0" id="tCL_col">
+                   <ul id="OrderColumns" class="connectedSortable">
+                            <li>Tasa de riesgo de pobreza<input type="hidden" name="columns" value="70265"><div class="swapContent">
+	<button type="button" class="swapDown swapButtons" tabindex=0 title="Desplazar abajo">
+		<i class="ii ii-small ii-caret-down"></i>
+	</button>
+	<button type="button" class="swapUp swapButtons" tabindex=0 title="Desplazar arriba">
+		<i class="ii ii-small ii-caret-up"></i>
+	</button>
+	<button type="button" class="swapColumn swapChange swapButtons" tabindex=0 title="Pasar a fila">
+		<i class="ii ii-small ii-caret-left"></i>
+	</button>
+	<button type="button" class="swapRown swapChange swapButtons" tabindex=0 title="Pasar a columna">
+		<i class="ii ii-small ii-caret-right"></i>
+	</button></div></li>
+                            	<li>Periodo<input type="hidden" name="columns" value="p_per"><div class="swapContent">
+	<button type="button" class="swapDown swapButtons" tabindex=0 title="Desplazar abajo">
+		<i class="ii ii-small ii-caret-down"></i>
+	</button>
+	<button type="button" class="swapUp swapButtons" tabindex=0 title="Desplazar arriba">
+		<i class="ii ii-small ii-caret-up"></i>
+	</button>
+	<button type="button" class="swapColumn swapChange swapButtons" tabindex=0 title="Pasar a fila">
+		<i class="ii ii-small ii-caret-left"></i>
+	</button>
+	<button type="button" class="swapRown swapChange swapButtons" tabindex=0 title="Pasar a columna">
+		<i class="ii ii-small ii-caret-right"></i>
+	</button></div></li>
+                              </ul>
+                 </th>
+                 </tr>
+                 <tr>
+                 <th rowspan="3" class="tCL_0"  id="tCL_row">
+                 <ul id="OrderRows" class="connectedSortable">
+                      <li>Tipo de hogar<input type="hidden" name="rows" value="70264"><div class="swapContent">
+	<button type="button" class="swapDown swapButtons" tabindex=0 title="Desplazar abajo">
+		<i class="ii ii-small ii-caret-down"></i>
+	</button>
+	<button type="button" class="swapUp swapButtons" tabindex=0 title="Desplazar arriba">
+		<i class="ii ii-small ii-caret-up"></i>
+	</button>
+	<button type="button" class="swapColumn swapChange swapButtons" tabindex=0 title="Pasar a fila">
+		<i class="ii ii-small ii-caret-left"></i>
+	</button>
+	<button type="button" class="swapRown swapChange swapButtons" tabindex=0 title="Pasar a columna">
+		<i class="ii ii-small ii-caret-right"></i>
+	</button></div></li>
+                            </ul>
+                 </th>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 </tr>
+                 <tr>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 </tr>
+                 <tr>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 <td class='dCIe' headers="tCL_row tCL_col">.</td>
+                 </tr>
+               </table>
+              </li>
+            <li>
+                    <div id="capa_tabla_showdec">
+                      <label for="formato_tabla_dec">
+                        <span>Decimales a mostrar:</span>
+                      </label>
+                      <select id="formato_tabla_dec" name="formato_tabla_dec">
+                             <option title="Por defecto" value="">Por defecto</option>
+                            <option title="0" value="0">0</option>
+                                 <option title="1" value="1">1</option>
+                                 </select>
+                      </div>
+                    </li>
+               </ul>
+            </li>
+            </ul>
+
+
+            </li>
+
+          <li class="seccNotas empty " role="menuitem">
+	        <span role="button" id="tituloNotas" class="title texto_notas">Notas ( 4 )</span>
+        <ul id="capaListadoNotas" class="notas">
+            <li class="empty">En la encuesta de Condiciones de Vida, los ingresos que se utilizan en el cálculo de variables como rentas y  tasa de riesgo de pobreza corresponden siempre al año anterior.</li>
+               <li class="empty">Tasa de riesgo de pobreza: Tasa de riesgo de pobreza (con alquiler imputado):<br>
+La definición de renta del hogar incluye el alquiler imputado. El alquiler imputado se aplica a los hogares que no pagan un alquiler completo por ser propietarios o por ocupar una vivienda alquilada a un precio inferior al de mercado o a título gratuito. El valor que se imputa es el equivalente al alquiler que se pagaría en el mercado por una vivienda similar a la ocupada, menos cualquier alquiler realmente abonado. Asimismo se deducen de los ingresos totales del hogar los intereses de los préstamos solicitados para la compra de la vivienda principal.
+</li>
+               <li class="empty">Umbral de pobreza: es el 60% de la mediana de los ingresos anuales por unidad de consumo (escala OCDE modificada), tomando la distribución de personas. Los ingresos por unidad de consumo se obtienen dividiendo los ingresos totales del hogar entre el número de unidades de consumo.
+</li>
+               <li class="empty">Se entiende por niño dependiente a todos los menores de 18 años y a las personas de 18 a 24 años económicamente inactivas para las que al menos uno de sus padres es miembro del hogar. </li>
+               </ul></ul>
+       <div class="capaClear"></div>
+
+       <div id="capaSeparacion"></div>
+         <div id="capaTotalSeriesCeldas" role="status">
+             <span id="totalSeriesCeldas">Total:</span>
+             <span id="NumSeries" class="paddingRight">0</span><span>series</span><span class="paddingBothSides">y </span><span id="NumCeldas" class="paddingRight">0</span><span>datos</span>
+          </div>
+
+
+          <div id="capaBotones">
+                 <input type="hidden" name=totalOps value="4">
+                 <input type="hidden" name="numCri" value="-1">
+                  <input type="submit" class="botonSel" id="botonConsulSele" name="consulsele" value="Consultar selección"
+                      onmouseover="">
+<!-- 				      	 	   		onmouseover="">		 -->
+<input type="submit" class="botonSel all" id="botonConsulTodo" name="ct" value="Consultar todo"
+                          onmouseover="">
+                    </div>
+
+      <div class="capaClear"></div>
+
+
+      </form>
+    </main><footer><div id="pie" class="d2">	<div class="homePie" >
+		<ul>
+			<li><a href="/infoine/">
+				<i class="ii ii-mail"></i> <strong>Contacto</strong></a>
+			</li>
+			<li><a href="/indiceweb.htm">Mapa web</a></li>
+			<li>
+				<a href="/dyngs/AYU/index.htm?cid=125">
+					Aviso legal
+				</a>				
+			</li>
+			<li><a href="/dyngs/AYU/index.htm?cid=127">Accesibilidad</a></li>
+			<li><a href="/dyngs/Prensa/index.htm?cid=1608">Prensa</a></li>
+	
+			<li class="margen_sup20imp"><a href="/dyngs/MYP/index.htm?cid=1">Clasificaciones y estándares</a></li>
+			<li><a href="/dyngs/MYP/index.htm?cid=10">Nuevos proyectos</a></li>
+		</ul>
+	</div>
+	<div class="homePie">
+		<ul>
+			<li><a href="/dyngs/INE/index.htm?cid=498">El INE</a></li>
+			<li><a href="/dyngs/INE/index.htm?cid=401">Transparencia</a></li>
+			<li><a href="/dyngs/INE/index.htm?cid=582">El Sistema Estadístico del Estado</a></li>
+			<li><a href="/dyngs/MYP/es/index.htm?cid=35">Calidad</a></li>
+			<li><a href="/dyngs/INE/index.htm?cid=542">Sistema Estadístico Europeo</a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie">
+		<ul>
+			<li><a href="/dyngs/FYE/index.htm?cid=1791">Formación y empleo</a></li>
+			<li><a href="/dyngs/FYE/es/index.htm?cid=1802">Prácticas universitarias</a></li>
+			<li><a href="/dyngs/FYE/es/index.htm?cid=1802">Becas</a></li>
+			<li><a href="/dyngs/FYE/index.htm?cid=166">Oposiciones</a></li>
+			<li><a href="/dyngs/explica/index.htm?cid=1693" target="_blank"  rel="noopener">Explica</a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie">
+		<ul>
+			<li><a href="/dyngs/SER/index.htm?cid=1550">Atención al público</a></li>
+			<li><a href="/dyngs/DAB/es/index.htm?cid=1722">Datos abiertos</a></li>
+			<li><a href="/dyngs/PUB/index.htm?cid=1440" aria-label="Catalogo de Publicaciones">Publicaciones</a></li>
+			<li><a href="/dyngs/SER/index.htm?cid=1391">Carta de servicios</a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie" >
+		<ul>
+			<li>Síguenos</li>
+			<li><a class="ii ii-twitter-x" href="https://twitter.com/es_ine" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">X</span></a></li>
+			<li><a class="ii ii-youtube" href="https://www.youtube.com/INEDifusion" target="_blank"  rel="noopener" title="Abre ventana nueva"><span class="tit">Youtube</span></a></li>
+			<li><a class="ii ii-instagram" href="https://www.instagram.com/es_ine_/" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">Instagram</span></a></li>
+			<li><a class="ii ii-linkedin" href="https://www.linkedin.com/company/ine-es" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">LinkedIn</span></a></li>
+			<li><a class="ii ii-feed" href="/dyngs/AYU/index.htm?cid=1303" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">Canal RSS</span></a></li>
+			<li><a class="ii ii-github" href="https://github.com/es-ine" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">GitHub</span></a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie copyright">
+		<address aria-label='Dirección INE'>
+			<span>
+				&copy; 2026 <a href="https://www.ine.es/" rel="author cc:attributionURL dct:creator" property="cc:attributionName">INE. Instituto Nacional de Estadística</a>			
+				<a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;" title ="Este sitio web y su contenido están bajo licencia CC BY-SA 4.0">
+					<i class="ii ii-cc ii-normal"></i>
+					<i class="ii ii-by ii-normal"></i>
+				</a>
+			</span>
+			<abbr>Avda. Manoteras, 52 - 28050 - Madrid - España</abbr>
+			<span><a class='phone' href='tel:+34915839100'>Tlf: (+34) 91 583 91 00</a></span>
+		</address>
+	</div>
+	</div>
+		<!-- boton subir -->
+		
+		<button class="ir-arriba" aria-label="Botón para volver arriba" title="Volver arriba">
+			<i class="ii ii-caret-up"></i>
+		</button>
+			
+		<!-- fin boton subir -->
+	</footer>
+	
+		
+			
+			
+			
+			
+			
+		</div>
+		
+		
+		<!-- Codigo de seguimiento de Google Analytics  -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script >
+	var script = document.createElement('script');
+       script.defer = true;
+	script.src = 'https://www.googletagmanager.com/gtag/js?id=UA-19028967-1';
+	document.body.append(script);	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+ 
+	gtag('config', 'UA-19028967-1');
+</script>
+		<script src='/menus/_b/js/politicaCookies.js' ></script>
+		
+		
+		
+</body>
+</html>

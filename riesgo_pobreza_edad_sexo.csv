@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+		<title>Tasa de riesgo de pobreza por edad y sexo.(9958)</title>
+		<script>
+			var pathJaxi = "/jaxiT3/";
+		    var tablaId = 9958;
+		    var fkEstilo = -1;
+			var maxCeldasJs=1000;
+			var simbolIlum = ["^","$"];
+			var graficoEnabled = '1';
+			var isInformeActivo = '0';
+			var mapaEnabled = '1'
+			var descargaGrafico = '1';
+			var descargaMapa = '1';
+			</script>
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta charset="UTF-8">
+<link rel="shortcut icon" href="/menus/img/favicon.ico" type="image/x-icon">
+<link href="/menus/img/favicon.png" rel="apple-touch-icon">
+<link href="/menus/img/apple-touch-icon-57x57-precomposed.png" rel="apple-touch-icon" sizes="57x57">
+<link href="/menus/img/apple-touch-icon-60x60-precomposed.png" rel="apple-touch-icon" sizes="60x60">
+<link href="/menus/img/apple-touch-icon-72x72-precomposed.png" rel="apple-touch-icon" sizes="76x76">
+<link href="/menus/img/apple-touch-icon-76x76-precomposed.png" rel="apple-touch-icon" sizes="76x76">
+<link href="/menus/img/apple-touch-icon-114x114-precomposed.png" rel="apple-touch-icon" sizes="114x114">
+<link href="/menus/img/apple-touch-icon-120x120-precomposed.png" rel="apple-touch-icon" sizes="120x120">
+<link href="/menus/img/apple-touch-icon-144x144-precomposed.png" rel="apple-touch-icon" sizes="144x144">
+<link href="/menus/img/apple-touch-icon-152x152-precomposed.png" rel="apple-touch-icon" sizes="152x152">
+<link href="/menus/img/apple-touch-icon-160x160-precomposed.png" rel="apple-touch-icon" sizes="160x160">
+<link href="/menus/img/apple-touch-icon-180x180-precomposed.png" rel="apple-touch-icon" sizes="180x180">
+<link href="/menus/img/favicon-192x192.png" rel="icon" sizes="192x192">
+<link href="/menus/img/favicon-160x160.png" rel="icon" sizes="160x160">
+<link href="/menus/img/favicon-128x128.png" rel="icon" sizes="128x128">
+<link href="/menus/img/favicon-96x96.png" rel="icon" sizes="96x96">
+<link href="/menus/img/favicon-32x32.png" rel="icon" sizes="32x32">
+<link href="/menus/img/favicon-16x16.png" rel="icon" sizes="16x16">
+<meta property="og:locale" content="es_ES" >
+	<meta property="og:type" content="website">
+<meta property="og:site_name" content="INE">
+<meta property="og:image" content="https://www.ine.es/menus/_b/img/logoINESocial.png">
+<meta property="og:image:secure_url" content="https://www.ine.es/menus/_b/img/logoINESocial.png">
+<meta property="og:image:alt" content="Logo">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="326">
+<meta property="og:image:height" content="126">
+<meta content="True" name="HandheldFriendly">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=yes">
+<meta name="robots" content="index, follow">
+  <script type="text/javascript" src="/jaxiT3/ruxitagentjs_ICA7NVfgqrux_10351261123132658.js" data-dtconfig="app=50b3efb0f7e34fcb|srtbv=4|owasp=1|featureHash=ICA7NVfgqrux|srsr=1000|rdnt=1|uxrgce=1|cuc=c132n50s|mel=100000|expw=1|dpvc=1|lastModification=1797258297023|postfix=c132n50s|tp=500,50,0|srbbv=3|agentUri=/jaxiT3/ruxitagentjs_ICA7NVfgqrux_10351261123132658.js|reportUrl=/jaxiT3/rb_bf23632fbc|rid=RID_2101290232|rpid=1503656226|domain=ine.es"></script><script type="application/ld+json" id="Organization">
+{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id" :"https://www.ine.es#Organization",
+    "name": "INE - Instituto Nacional de Estadística",
+    "url": "https://www.ine.es/",
+    "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Madrid, España",
+        "postalCode": "28050",
+        "streetAddress": "Avenida de Manoteras, 50-52"
+    },
+    "contactPoint": [
+        {
+        "@type": "ContactPoint",
+        "contactType" : "Escribir a InfoINE",
+        "url": "https://www.ine.es/infoine/"
+    },
+    {
+        "@type": "ContactPoint",
+        "telephone": "(+34) 91-583-91-00",
+        "faxNumber": "(+34) 91-583-91-58",
+        "contactType" : "Información al público y centralita",
+        "hoursAvailable":[
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "09:00",
+                "closes": "14:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [ "Monday", "Tuesday", "Wednesday", "Thursday"],
+                "opens": "16:00",
+                "closes": "18:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": [ "Friday"],
+                "opens": "09:00",
+                "closes": "14:00"            
+            }
+        ]
+    },
+    {
+        "@type": "ContactPoint",
+        "telephone": "(+34) 91-583-94-38",
+        "faxNumber": "(+34) 91-583-45-65",
+        "contactType" : "Librería Índice",
+        "email": "indice@ine.es"
+    },
+    {
+        "@type": "ContactPoint",
+        "telephone": "(+34) 91-583-94-11",
+        "contactType" : "Biblioteca",
+        "email": "biblioteca@ine.es"
+    }
+    ],
+    "logo": [
+        {
+            "@type": "ImageObject",
+            "@id": "https://www.ine.es/#logo",
+            "url": "https://www.ine.es/menus/_b/img/logoINESocial.png",
+            "width": 326,
+            "height": 125,
+            "name": "Logotipo INE (Instituto Nacional de Estadística)"
+        }
+    ],
+    "sameAs": [
+        "https://twitter.com/es_ine",
+        "https://www.youtube.com/@es_ine",
+        "https://www.instagram.com/es_ine_/",
+        "https://es.linkedin.com/company/ine-es"
+    ]
+}
+ 
+</script><script type="application/ld+json" id="WebSite">
+{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://www.ine.es/#WebSite",            
+    "name": "INE - Instituto Nacional de Estadística",
+    "inLanguage": "es",     
+    "headline": "Instituto Nacional de Estadística",
+    "description" : "El INE elabora y distribuye estadisticas de Espana. Este servidor contiene: Censos de Poblacion y Viviendas 2001, Informacion general, Productos de difusion, Espana en cifras, Datos coyunturales, Datos municipales, etc.. Q2016.es",
+    "url": "https://www.ine.es/", 
+    "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.ine.es/buscar/searchResults.do?L=1&searchString={query}",
+        "query" : "required",
+        "query-input": "required name=query"
+    }
+}</script>
+<script src="/menus/_b/js/general.js?L=0&fp=0&chars=UTF-8"></script>
+<script src="/menus/_b/js/component/ine.js?L=0"></script>
+<script async src="/menus/js/loading.js"></script>
+<link rel="preload" as="style" media="screen" href="/menus/lib/jquery-ui/1.12.1/jquery-ui.css" onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')"  ><link rel="preload" as="style" href="/menus/_b/fonts/fontAwesome/css/all.min.css" onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')">
+<noscript>
+	<link rel="stylesheet" media="screen" href="/menus/lib/jquery-ui/1.12.1/jquery-ui.css">	<link rel="stylesheet" href="/menus/_b/fonts/fontAwesome/css/all.min.css">
+	</noscript>
+	
+	<script >
+	var sepMil= ".";
+var sepDec= ",";
+var docIsLoaded=false;
+var HM_Menu_Dir="/menus/";
+var HM_Menu_DirVersion="/menus/_b/";
+var HM_imgDir="/menus/img/";
+var HM_DirJs="/menus/js/";
+var HM_idioma="es";
+var HM_idiomaINE="0";
+var othethickbox="";
+var INE_Servidor="";
+var INE_ServidorAbsoluta="https://www.ine.es";
+var HTMLVersion=5;
+var showBtnAddCesta=false;
+var isIE=false;
+var PLOTLY_FORCE = false;
+var PLOTLY_ENABLED = false;	</script>
+	<script src="/menus/lib/jquery.js"></script>	
+	
+	<script async src="/menus/lib/jquery-ui/1.12.1/jquery-ui.js"></script>
+	<link rel="preload" as="style" href="/menus/_b/css/component/components.css?L=0&amp;cbar=1&amp;fadm=1&amp;ilp=1&amp;pnls=1&amp;smap=1&amp;emap=1&amp;sv=2&amp;tbs=1" onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')">
+<noscript>
+    <link rel="stylesheet" href="/menus/_b/css/component/components.css?L=0&amp;cbar=1&amp;fadm=1&amp;ilp=1&amp;pnls=1&amp;smap=1&amp;emap=1&amp;sv=2&amp;tbs=1">
+</noscript>
+<script defer src="/menus/_b/js/component/components.js?L=0&amp;cbar=1&amp;fadm=1&amp;ilp=1&amp;pnls=1&amp;smap=1&amp;emap=1&amp;sv=2&amp;tbs=1"></script><link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/base.css?vnew=0">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/cabecera_pie.css">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/cabecera_pie_print.css" media="print">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/nav.css">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/nav_print.css" media="print">
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as')" href="/menus/_b/css/iconos.css"><noscript>
+	<link rel="stylesheet" href="/menus/_b/css/base.css?vnew=0">
+	<link rel="stylesheet" href="/menus/_b/css/cabecera_pie.css">
+	<link rel="stylesheet" href="/menus/_b/css/cabecera_pie_print.css" media="print">
+	<link rel="stylesheet" href="/menus/_b/css/nav.css">
+	<link rel="stylesheet" href="/menus/_b/css/nav_print.css" media="print">
+	<link rel="stylesheet" href="/menus/_b/css/iconos.css">
+</noscript>
+	
+	
+		<script async src="/menus/NC/status.js?L=0"></script>
+	
+	<link rel="stylesheet" href="/menus/lib/jqplot/1.0.9/jquery.jqplot.min.css">
+<script src="/menus/lib/jqplot/1.0.9/jquery.jqplot.min.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.json2.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.barRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.pointLabels.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.categoryAxisRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.logAxisRenderer.js" ></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.cursor.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasTextRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasAxisLabelRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasAxisTickRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.dateAxisRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.highlighter.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.canvasOverlay.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.pieRenderer.js"></script>
+<script src="/menus/lib/jqplot/1.0.9/plugins/jqplot.enhancedLegendRenderer.js"></script>
+<link rel="preload" as="style"  onload="this.rel='stylesheet'; this.removeAttribute('onload'); this.removeAttribute('as'); try{loadUrlScript('/menus/_b/js/consul.js?l=es',null,null);}catch{}" href="/menus/_b/css/cesta.css">
+			
+	
+	
+	
+	
+	<script async src="/menus/js/cookie.js"></script>
+	
+	<script async src="/menus/plantillas/buscar/js/liveSearch.js" ></script>
+	<script async src="/menus/_b/js/cabecera.js?v=1&qz=0"></script>	
+	<script async src="/ua/urlcorta.js"></script>
+	<script async src="/menus/_b/js/social.js"></script>
+	<script async src="/menus/js/thickboxINE.js"></script>
+	<script>
+var dirPlantilla='/menus//plantillas/jaxiT3/';
+var dirApp='./';
+</script>
+<script src="/menus/js/validators.js"></script>
+<script src="/menus/plantillas/jaxiT3/js/jaxi.js"></script>
+<script src="/menus/plantillas/jaxiT3/js/jaxiT3Json.js"></script><!--[if IE]><script src="/menus/plantillas/jaxiT3/js/excanvas.js"></script><![endif]-->
+<link rel="stylesheet" href="/menus/plantillas/jaxiT3/css/jaxiT3.css"><link rel="stylesheet" href="/menus/css/mapas.css">		<script src="/menus/js/grafico.js?l=0"></script><script>var exec_loadingOnLoad='1';</script>	
+		
+	
+</head>
+<body >
+		<div class="contenedor">
+	<div class="overlay"></div>
+	<header>
+	
+		 <div class="flex-block-left-auto">
+			<div class="ImagenLogoIne">
+				 <a href="/"><img src="/menus/_b/img/LogoINE.svg" alt="SIGLAS Instituto Nacional de Estadística">
+							
+				</a>
+	
+			</div>
+		
+			<div class="MenuDch">
+				<div class="Menu_idioma">
+					<div><ul><li></li></ul></div>
+						
+				</div>
+	
+					<div  class="capa_Menu_cabeceraBuscador">
+					<form name="Menu_cabeceraBuscador" id="Menu_cabeceraBuscador"
+						  action="/buscar/searchResults.do" accept-charset="UTF-8"
+						  onsubmit="return Buscador_Valida();" method="get" class="">
+						<input tabindex="0" placeholder='Escriba el texto para buscar' aria-label='Escriba el texto para buscar' class="Menu_searchString" id="searchString" name="searchString" value="" autocomplete="off" type="search">
+						<button type="submit" name="Menu_botonBuscador" id="Menu_botonBuscador" aria-label='Acción de buscar en el sitio web'></button>
+						<input name="searchType" id="searchType" value="DEF_SEARCH" type="hidden">
+						<input name="startat" id="startat" value="0" type="hidden">
+						<input name="L" value="0" type="hidden"> </form>
+				</div>
+				
+			</div>
+		
+		</div>
+	</header>
+	
+	
+	<nav aria-label="Menú Principal" class=" main-menu"  >
+	<div>
+		<div class="toggleBtn">
+			<a href="/indiceweb.htm" id="sidebarCollapse" class="btn btn-info no-events" aria-label="Mostrar/ocultar el menú principal de navegación" title="Menú de navegación">
+				<i class="ii ii-bars"></i>
+			</a>
+		<script id="loaderFCPSC">
+			document.head.insertAdjacentHTML("beforeend", `<style id="loaderFCPST">
+				.loaderFCP { background-size: cover; width: 35px; height: 35px; transform: rotate(0deg); animation: rotationLoader 1s linear infinite; display: block; border: 2px solid white; border-radius: 100px; border-color: white white transparent white; }
+				@keyframes rotationLoader { 100% { transform: rotate(360deg); } }
+			</style>`);			document.querySelector(".main-menu .toggleBtn a").onclick=function(){
+				this.children[0].setAttribute("class", "loaderFCP")
+				return false;
+			}
+		</script>
+		
+		<img src="/menus/_b/img/LogoINESiglasMini.svg" class="nav-logo" alt="Instituto Nacional de Estadí­stica">
+		</div>		<div id="sidebarLayer" class="intellimenu-layer" style="display: none;"></div>
+		<ul class="secondList">
+			<li>
+				<a class="tit" href="/dyngs/CEL/index.htm?cid=41" role="button" aria-expanded="false" aria-label="Censo Electoral" target="_blank">Censo Electoral</a></li>
+			<li>
+				<a class="tit" href="https://sede.ine.gob.es" role="button" aria-expanded="false"  aria-label="Sede electrónica" target="_blank" rel="noopener">Sede electrónica</a>
+			</li>			
+			<li class="dropdown">
+				<a id="shareBtn" data-toggle="drop-down" onclick="this.classList.toggle('active')" href="javascript:void(0)" role="button" aria-haspopup="true" aria-expanded="false"  aria-label="Compartir"> 
+					<span class="tit">Compartir</span>
+					<i class="ii ii-share"></i>
+				</a>
+				<ul class="dropdown-menu" title="Lista de redes para compartir página">
+					<li>
+						<a id="shareTwitter" data-social-text="INE. Instituto Nacional de Estadística" data-social-via="es_ine" class="" href="#shareTwitter" target="SocialShared" title="Abre ventana nueva X">
+							<span class="tit">X</span>
+							<i class="ii ii-twitter-x"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareFacebook" data-social-text="INE. Instituto Nacional de Estadística" href="#shareFacebook" target="SocialShared" title="Abre ventana nueva Facebook">
+							<span class="tit">Facebook</span>
+							<i class="ii ii-facebook"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareLinkedin" data-social-text="INE. Instituto Nacional de Estadística" href="#shareLinkedin" target="SocialShared" title="Abre ventana nueva Linkedin">
+							<span class="tit">Linkedin</span>
+							<i class="ii ii-linkedin"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareWhatsapp" data-social-text="INE. Instituto Nacional de Estadística" href="#shareWhatsapp" target="SocialShared" title="Abre ventana nueva WhatsApp">
+							<span class="tit">WhatsApp</span>
+							<i class="ii ii-whatsapp"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareMail" data-social-text="INE. Instituto Nacional de Estadística" href="#shareMail" target="_self" title="Abre ventana nueva">
+							<span class="tit">Correo Electrónico</span>
+							<i class="ii ii-mail"></i>
+						</a>
+					</li>
+					<li>
+						<a id="shareClipboard" data-social-text="INE. Instituto Nacional de Estadística" href="#shareClipboard" target="_self" title="Abre ventana nueva">
+							<span class="tit">Copiar al portapapeles</span>
+							<i class="ii ii-copy"></i>
+						</a>
+					</li>
+				</ul>
+			</li>
+			
+		</ul>
+	</div>
+</nav>
+	<main>
+	
+	
+	
+<script src="/menus/plantillas/jaxiT3/js/jaxiDatos.js"></script>
+<script src="/menus/js/mapasINE/visualINE.js"></script>
+<script src="/menus/js/mapasINE/savetoimg.js"></script>
+<script src="/menus/js/mapasINE/svg-pan-zoom.min.js"></script>
+<script>
+	const targetReferences = { "#tabs-grafico": "graficoForm", "#tabs-mapa": "mapaForm", "#tabs-tabla": "volverForm", "#tabs-informe": "volverForm" };
+	const validateTags = ['INPUT', 'SELECT', 'TEXTAREA', 'BUTTON'];
+	function UrlCorta_InfoPOST(){
+		var target = getSelectedTarget();
+		const excludes = (target === "#tabs-tabla" || target === "#tabs-informe") ? ["vueltaDatos", "t"] : [];
+		return UrlCorta_Serialize(targetReferences[target], excludes);
+	}
+	function UrlCorta_Serialize(id, exclude = [], start = []){
+		const fields = UrlCorta_Filter(id, exclude, start);
+		if(id != "volverForm"){
+			const names = new Set(fields.map(el => el.name));
+			const reference = UrlCorta_Filter("volverForm", ["vueltaDatos", "t"], ["cri"]);
+			reference.forEach(input => { if (!names.has(input.name)) fields.push(input); });
+		}
+		return fields.filter(input => input.name && input.value).map(input => ({ name: input.name, value: input.value }));
+	}
+	function UrlCorta_Filter(id, exclude = [], start = []){
+		const form = document.getElementById(id);
+		return Array.from(form.elements).filter(el => {
+			if (el.value === '') return false;
+			if (exclude.includes(el.name)) return false;
+			if (start.length > 0 && start.some(prefix => el.name.startsWith(prefix))) return false;
+			if (el.type === 'submit' || el.disabled) return false;
+			return validateTags.includes(el.tagName);
+		});
+	}
+</script>
+<div class="customBar cbMiga AppToolBarImg2">
+	<div class="group">
+			<nav class="cbMigaTitle" aria-label="">
+				<ul class="miga">
+		<li><a href="/dyngs/INEbase/listaoperaciones.htm">INEbase</a></li><li class='medio'><a href="/dyngs/INEbase/categoria.htm?c=Estadistica_P&cid=1254735976608">Condiciones de vida</a></li><li class='medio'><a href="/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736176807&menu=resultados&idp=1254735976608">Encuesta de Condiciones de Vida (ECV)</a></li><li class="medio"><a href="/dynt3/inebase/index.htm?padre=1927&capsel=1927">Resultados nacionales</a>
+						</li>
+					</ul></nav>
+		</div>
+	<div class="group">
+			<a href="/dyngs/INEbase/listaoperaciones.htm">
+						<img src="/menus/img/logoinebase.svg" alt="Inicio Inebase">
+					</a>		
+				</div>
+	</div>
+<br class="limpia">
+	
+	<input type="hidden" id="oper" name="oper" value="155">
+ 			<input type="hidden" id="sel_oper" name="sel_oper" class="input_seleccionados" value="1" >
+		<span class="cab1">Resultados nacionales</span>
+			<span class="cab2">Riesgo de pobreza (renta año anterior a la entrevista)</span>
+				<h1 class="cab3" id="idCab3">Tasa de riesgo de pobreza por edad y sexo.</h1>
+			<ul class="seccJaxi ii-group">
+		<li class="titulo_detalle_datos">
+			<div id="capaIconosDatos">
+				<span id="tablaDetalle"><strong>Unidades:&nbsp;</strong>  %</span>
+					<div class="right">
+
+					<form id="volverForm" name="volverForm"
+						action="Tabla.htm?t=9958" method="POST">
+					 	<button class="iconoExporta" id="btnVolver" title="Nueva selección" >
+					 		<i class="ii ii-big ii-cog ii-circle"></i>
+					 	</button>
+						<input type="hidden" name="t" value="9958">
+														<input type="hidden" name="vueltaDatos" value="1">
+					</form>
+
+					<button class="iconoExporta" type="button" id="descargaMapa" title="Descarga mapa">
+						<i class="ii ii-big ii-download ii-circle"></i>
+					</button>
+					<button class="iconoExporta" type="button" id="descargaGrafico" title="Descarga gráfico">
+						<i class="ii ii-big ii-download ii-circle"></i>
+					</button>
+
+					<form id="descargaForm" name="descargaForm" action="dlgExport.htm" method="POST">
+						<input type="hidden" name="form" value="1">
+						<input type="hidden" name="t" value="9958">
+													<button class="thickbox iconoExporta" id="btnDescargaForm" name="btnDescargaForm" title="Formatos de descarga disponibles">
+							<i class="ii ii-big ii-download ii-circle"></i>
+						</button>
+					</form>
+
+					<form id="widgetFormGrafico" name="widgetFormGrafico"
+							action="WidgetServlet.htm?t=9958&ratio=0.9" method="POST">
+							 <button class="thickbox iconoExporta" id="btnWidgetGrafico" name="btnWidgetGrafico" title="Generador de Widgets">
+							 	<i class="ii ii-big ii-widget-code ii-circle"></i>
+							 </button>
+						</form>
+					<form id="widgetFormTabla" name="widgetFormTabla"
+							action="WidgetServlet.htm?t=9958&ratio=0.9" method="POST">
+							 	<button class="thickbox iconoExporta" id="btnWidgetTabla"	name="btnWidgetTabla" title="Generador de Widgets">
+							 		<i class="ii ii-big ii-widget-code ii-circle"></i>
+							 	</button>
+
+													<input type="hidden" name="t" value="9958">
+																	<input type="hidden" name="p_widgetFormTabla" value="1">
+						</form>
+					<form id="dlgExportCesta" name="dlgExportCesta" action="dlgExportCesta.htm" method="POST">
+							<input type="hidden" name="form" value="1">
+							<input type="hidden" name="dest" value="cesta">
+							<input type="hidden" name="t" value="9958">
+							<input type="hidden" name="serie" value="ECV4740">
+								<input type="hidden" name="serie" value="ECV4728">
+								<input type="hidden" name="serie" value="ECV4716">
+								<button class="thickbox iconoExporta" id="btnCesta" name="btnCesta" title="Añadir series a la cesta">
+									<i class="ii ii-big ii-basket ii-circle"></i>
+								</button>
+							</form>
+					<a role="button" title="Metodología" aria-label="Metodología" href="/dynt3/metadatos/es/RespuestaDatos.htm?oe=30453" target="_blank">
+							<i class="ii ii-big ii-metadata ii-circle"></i>
+						</a>
+					<button class="iconoExporta" type="button" id="maximizeTab" title="Maximizar ventana">
+						<i class="ii ii-big ii-maximize ii-circle"></i>
+					</button>
+
+				</div> </div>
+		</li>
+	</ul>
+	<div id="tabs">
+		<ul>
+				<li class="tabs-tabla"><a href="#tabs-tabla">Tabla</a></li>
+				<li class="tabs-grafico"><a href="#tabs-grafico">Gráfico</a></li>
+			</ul>
+		<div id="operationDialog" class="opt-dialog">
+			<div class="optListButtons">
+				<input type="button" class="selection optButton selectAll" value="Seleccionar todo">
+				<input type="button" class="selection optButton deSelectAll" value="Desmarcar todo">
+			</div>
+			<ul>
+				<li class="summ"><input type="checkbox" id="summatory" class="operacion summ" value="Sumatorio" title="Sumatorio">Sumatorio</li>
+				<li class="med"><input type="checkbox" id="medium" class="operacion med" value="Media" title="Media">Media</li>
+				<li class="cuart1"><input type="checkbox" id="cuartil1" class="operacion cuartil1" value="Cuartil1.EXC" title="Cuartil 1">Cuartil 1</li>
+				<li class="median"><input type="checkbox" id="median" class="operacion cuartil2" value="Cuartil2.EXC" title="Cuartil 2 (Mediana)">Cuartil 2 (Mediana)</li>
+				<li class="cuart3"><input type="checkbox" id="cuartil3" class="operacion cuartil3" value="Cuartil3.EXC" title="Cuartil 3">Cuartil 3</li>
+				<li class="desv"><input type="checkbox" id="desv" class="operacion desv" value="Desviacion Tipica" title="Desviación típica">Desviación típica</li>
+				<li class="count"><input type="checkbox" id="count" class="operacion count" value="Contar" title="Contar">Contar</li>
+				<li class="max"><input type="checkbox" id="max" class="operacion max" value="Maximo" title="Máximo">Máximo</li>
+				<li class="min"><input type="checkbox" id="min" class="operacion min" value="Minimo" title="Mínimo">Mínimo</li>
+			</ul>
+			<div class="optListButtons">
+				<input type="button" class="operation optButton execute" value="Aceptar">
+			</div>
+		</div>
+		<div id="filterInformeDialog" class="filter-dialog">
+			<div class="optListButtons">
+				<input type="hidden" id="informeDes" value="Seleccione las filas/columnas que desea ocultar, pulsando sobre las cabeceras de filas o columnas.">
+				<input type="button" id="informeReset" class="informe optButton reset" value="Mostrar todo">
+				<input type="button" id="informeAccept" class="informe optButton accept" value="Cerrar">
+			</div>
+		</div>
+		<div id="tabs-tabla">
+				<table id="tablaDatos" class="general" aria-describedby="idCab3">
+					<thead><tr><td rowspan="2" class="th r0"></td><th scope="col" id="c_A0"  class="r0">Tasa de riesgo de pobreza (renta del año anterior a la entrevista)</th></tr><tr><th scope="col" id="c_B0"  headers="c_A0"  class="r1 lastCH cols">2025</th></tr></thead><tbody><tr><th scope="row" id="r_A1"  colspan="2"  class="s0 lastRH">Ambos sexos</th>
+<tr><th scope="row" id="r_B1"  headers="r_A1"  class="s1 rows">Total</th>
+<td headers="r_B1 c_B0"  class="sd" ><!--{"f":1735686000000,"s":"ECV4740"} -->19,5</td></tr><tr><th scope="row" id="r_A2"  colspan="2"  class="s0 lastRH">Hombres</th>
+<tr><th scope="row" id="r_B2"  headers="r_A2"  class="s1 rows">Total</th>
+<td headers="r_B2 c_B0"  class="sd" ><!--{"f":1735686000000,"s":"ECV4728"} -->18,6</td></tr><tr><th scope="row" id="r_A3"  colspan="2"  class="s0 lastRH">Mujeres</th>
+<tr><th scope="row" id="r_B3"  headers="r_A3"  class="s1 rows">Total</th>
+<td headers="r_B3 c_B0"  class="sd" ><!--{"f":1735686000000,"s":"ECV4716"} -->20,3</td></tr></tbody></table>
+			</div>
+		<!-- Fin Tab Tabla -->
+		<div id="tabs-mapa">
+			<div class="tabMapContent">
+				<div id="ContentMapa" class="ui-layout-center"></div>
+				</div>
+			</div>
+
+
+		<div id="tabs-grafico">
+		<div class="tabGraphContent">
+			<div class="ui-layout-west">
+				<form id="graficoForm">
+					<input type="hidden"
+									name="rows"
+									value="70243">
+							<input type="hidden"
+									name="rows"
+									value="70244">
+							<input type="hidden"
+									name="columns"
+									value="70246">
+							<input type="hidden"
+									name="columns"
+									value="p_per">
+							<input type="hidden"
+									name="columns"
+									value="p_oper">
+							<div class="gFContenido consGraph">
+							<fieldset class="fieldsettabs">
+								<legend class="oculto">Opciones del gráfico</legend>
+							<div class="gFtitulo">
+								<a class="tooltipINE"><span class="tituloGrafico">Seleccionar valores...</span><span class="tooltipINE-content">Puede seleccionar más de un valor en el periodo y en una de las otras variables.</span></a><br>
+							</div>
+
+									<ul id="accordion1" class="check basic ii-group">
+										<li style="display: none">
+											<span class="cabeceraCheck ">
+										Operaciones</span>
+										<ul class="checkItem">
+											<li class="tool">
+												<button title="Seleccionar todos" onclick=" selectCheckGaf(true,'operCheck');return false;">
+													<i class="ii ii-small ii-select-all"></i>
+												</button>
+												<button class="selectNone" title="Borrar selección" onclick=" selectCheckGaf(false,'operCheck');return false;">
+													<i class="ii ii-small ii-select-none"></i>
+												</button>
+											</li>
+											<li><label class="labelcheck"> <input type="checkbox" checked="checked" id="operCheck"
+																		name="oper" value="155">Encuesta de Condiciones de Vida (ECV)</label></li>
+												</ul></li>
+<li style="display: block">
+													<span class="cabeceraCheck" title="Desplegar valores del grupo para filtrar">Sexo</span>
+											<ul class="checkItem">
+												<li class="tool">
+													<button title="Seleccionar todos" onclick=" selectCheckGaf(true,'cri70243');return false;">
+														<i class="ii ii-small ii-select-all"></i>
+													</button>
+													<button class="selectNone" title="Borrar selección" onclick=" selectCheckGaf(false,'cri70243');return false;">
+														<i class="ii ii-small ii-select-none"></i>
+													</button>
+												</li>
+
+
+
+												<li><label class="labelcheck">
+															<input type="checkbox" checked="checked"
+																		id="value70243-438378"
+																		name="cri70243"
+																		value="438378">Ambos sexos</label></li>
+															<li><label class="labelcheck">
+															<input type="checkbox" checked="checked"
+																		id="value70243-438379"
+																		name="cri70243"
+																		value="438379">Hombres</label></li>
+															<li><label class="labelcheck">
+															<input type="checkbox" checked="checked"
+																		id="value70243-438380"
+																		name="cri70243"
+																		value="438380">Mujeres</label></li>
+															</ul>
+											</li>
+										<li style="display: none">
+												<span class="cabeceraCheck" title="Desplegar valores del grupo para filtrar">Edad</span>
+											<ul class="checkItem">
+												<li class="tool">
+													<button title="Seleccionar todos" onclick=" selectCheckGaf(true,'cri70244');return false;">
+														<i class="ii ii-small ii-select-all"></i>
+													</button>
+													<button class="selectNone" title="Borrar selección" onclick=" selectCheckGaf(false,'cri70244');return false;">
+														<i class="ii ii-small ii-select-none"></i>
+													</button>
+												</li>
+
+
+
+												<li><label class="labelcheck">
+															<input type="checkbox" checked="checked"
+																		id="value70244-438381"
+																		name="cri70244"
+																		value="438381">Total</label></li>
+															</ul>
+											</li>
+										<li style="display: none">
+												<span class="cabeceraCheck" title="Desplegar valores del grupo para filtrar">Tasa de riesgo de pobreza</span>
+											<ul class="checkItem">
+												<li class="tool">
+													<button title="Seleccionar todos" onclick=" selectCheckGaf(true,'cri70246');return false;">
+														<i class="ii ii-small ii-select-all"></i>
+													</button>
+													<button class="selectNone" title="Borrar selección" onclick=" selectCheckGaf(false,'cri70246');return false;">
+														<i class="ii ii-small ii-select-none"></i>
+													</button>
+												</li>
+
+
+
+												<li><label class="labelcheck">
+															<input type="checkbox" checked="checked"
+																		id="value70246-438388"
+																		name="cri70246"
+																		value="438388">Tasa de riesgo de pobreza (renta del año anterior a la entrevista)</label></li>
+															</ul>
+											</li>
+										<li style="display: block">
+											<span class="cabeceraCheck" title="Desplegar valores del grupo para filtrar">Periodo</span>
+										<ul class="checkItem">
+											<li class="tool">
+												<button title="Seleccionar todos" onclick=" selectCheckGaf(true,'periodo');return false;">
+													<i class="ii ii-small ii-select-all"></i>
+												</button>
+												<button class="selectNone" title="Borrar selección" onclick=" selectCheckGaf(false,'periodo');return false;">
+													<i class="ii ii-small ii-select-none"></i>
+												</button>
+											</li>
+
+											<li><label class="labelcheck"> <input
+																	type="checkbox" checked="checked"  name="periodo"
+																	value="28~2025">2025</label></li>
+															</ul>
+										</li>
+									<li><span class="cabeceraCheck" title="Desplegar opciones adicionales">Formato del gráfico</span>
+									<ul class="checkItem">
+										<li id="capa_columnas_grafico">
+											<label for="columnas_grafico">Seleccione la variable a pintar en las columnas:</label><br>
+											<select id="columnas_grafico" name="columnas_grafico">
+													<option value="per">Periodo</option>
+													</select>
+										</li>
+
+											<li>
+														<label for="ejeHorizontal">
+														Seleccione la variable a pintar en el eje horizontal:</label>
+														<select id="ejeHorizontal" name="ejeHorizontal">
+															<option value="per">Periodo</option>
+															</select>
+												</li>
+
+										<li>
+											<label for="tipoGrafico">Seleccione el tipo de gráfico:</label><br>
+											<select id="tipoGrafico" name="tipoGrafico">
+												<option value="lineas">Lineas</option>
+														<option value="barras" selected="selected">Barras verticales</option>
+														<option value="barrashorizontales">Barras horizontales</option>
+														<option value="barrasapiladas">Barras Apiladas</option>
+														<option value="barrashorizapiladas">Barras Horizontales Apiladas</option>
+														<option value="circular">Circular</option>
+														</select>
+										</li>
+
+										<li>
+												<div id="capaBotonGrafica">
+												<input id="graficar" class="botonSel botonGrafica" type="submit" value="Ver gráfico">
+											</div>
+										</li>
+
+										<li id="li_color_box" style="display: none">
+											<label for="in_color_box">Seleccione el color por defecto:</label>
+											<input type="color" id="in_color_box">
+										</li>
+
+									</ul>
+
+								</li>
+							</ul>
+						</fieldset>
+					</div>
+					<input type="hidden" name="L" value="0">
+
+				</form>
+
+			</div>
+			<div id="graph" class="ui-layout-center">
+					<div class="gFtitulo">
+						<div class="marco">
+							<span id="tituloGrafico"></span>
+						</div>
+					</div>
+					<div class="gFContenido">
+						<div id="graficoNuevo"></div>
+					</div>
+			</div>
+		</div>
+		</div>
+		<!-- Fin Tab Grafico -->
+	</div>
+	<!-- Fin Tabs -->
+
+	<ul class="secciones ii-group" role="menu" data-type="list" aria-labeledby="idCab3">
+			<li class="seccNotas empty " role="menuitem">
+		        <span id="tituloNotas" class="title texto_notas " role="button" >Notas ( 3 )</span>
+				<ul id="capaListadoNotas" class="subSecc notas">
+		
+					<li>En la encuesta de Condiciones de Vida, los ingresos que se utilizan en el cálculo de variables como rentas y  tasa de riesgo de pobreza corresponden siempre al año anterior.</li>
+						<li>Umbral de pobreza: es el 60% de la mediana de los ingresos anuales por unidad de consumo (escala OCDE modificada), tomando la distribución de personas. Los ingresos por unidad de consumo se obtienen dividiendo los ingresos totales del hogar entre el número de unidades de consumo.
+</li>
+						<li>Tasa de riesgo de pobreza,Tasa de riesgo de pobreza (con alquiler imputado):<br>
+La definición de renta del hogar incluye el alquiler imputado. El alquiler imputado se aplica a los hogares que no pagan un alquiler completo por ser propietarios o por ocupar una vivienda alquilada a un precio inferior al de mercado o a título gratuito. El valor que se imputa es el equivalente al alquiler que se pagaría en el mercado por una vivienda similar a la ocupada, menos cualquier alquiler realmente abonado. Asimismo se deducen de los ingresos totales del hogar los intereses de los préstamos solicitados para la compra de la vivienda principal. </li>
+						</ul>
+			</li>
+		</ul>
+	<div id="imgChart"></div>
+	
+	</main><footer><div id="pie" class="d2">	<div class="homePie" >
+		<ul>
+			<li><a href="/infoine/">
+				<i class="ii ii-mail"></i> <strong>Contacto</strong></a>
+			</li>
+			<li><a href="/indiceweb.htm">Mapa web</a></li>
+			<li>
+				<a href="/dyngs/AYU/index.htm?cid=125">
+					Aviso legal
+				</a>				
+			</li>
+			<li><a href="/dyngs/AYU/index.htm?cid=127">Accesibilidad</a></li>
+			<li><a href="/dyngs/Prensa/index.htm?cid=1608">Prensa</a></li>
+	
+			<li class="margen_sup20imp"><a href="/dyngs/MYP/index.htm?cid=1">Clasificaciones y estándares</a></li>
+			<li><a href="/dyngs/MYP/index.htm?cid=10">Nuevos proyectos</a></li>
+		</ul>
+	</div>
+	<div class="homePie">
+		<ul>
+			<li><a href="/dyngs/INE/index.htm?cid=498">El INE</a></li>
+			<li><a href="/dyngs/INE/index.htm?cid=401">Transparencia</a></li>
+			<li><a href="/dyngs/INE/index.htm?cid=582">El Sistema Estadístico del Estado</a></li>
+			<li><a href="/dyngs/MYP/es/index.htm?cid=35">Calidad</a></li>
+			<li><a href="/dyngs/INE/index.htm?cid=542">Sistema Estadístico Europeo</a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie">
+		<ul>
+			<li><a href="/dyngs/FYE/index.htm?cid=1791">Formación y empleo</a></li>
+			<li><a href="/dyngs/FYE/es/index.htm?cid=1802">Prácticas universitarias</a></li>
+			<li><a href="/dyngs/FYE/es/index.htm?cid=1802">Becas</a></li>
+			<li><a href="/dyngs/FYE/index.htm?cid=166">Oposiciones</a></li>
+			<li><a href="/dyngs/explica/index.htm?cid=1693" target="_blank"  rel="noopener">Explica</a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie">
+		<ul>
+			<li><a href="/dyngs/SER/index.htm?cid=1550">Atención al público</a></li>
+			<li><a href="/dyngs/DAB/es/index.htm?cid=1722">Datos abiertos</a></li>
+			<li><a href="/dyngs/PUB/index.htm?cid=1440" aria-label="Catalogo de Publicaciones">Publicaciones</a></li>
+			<li><a href="/dyngs/SER/index.htm?cid=1391">Carta de servicios</a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie" >
+		<ul>
+			<li>Síguenos</li>
+			<li><a class="ii ii-twitter-x" href="https://twitter.com/es_ine" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">X</span></a></li>
+			<li><a class="ii ii-youtube" href="https://www.youtube.com/INEDifusion" target="_blank"  rel="noopener" title="Abre ventana nueva"><span class="tit">Youtube</span></a></li>
+			<li><a class="ii ii-instagram" href="https://www.instagram.com/es_ine_/" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">Instagram</span></a></li>
+			<li><a class="ii ii-linkedin" href="https://www.linkedin.com/company/ine-es" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">LinkedIn</span></a></li>
+			<li><a class="ii ii-feed" href="/dyngs/AYU/index.htm?cid=1303" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">Canal RSS</span></a></li>
+			<li><a class="ii ii-github" href="https://github.com/es-ine" target="_blank" rel="noopener" title="Abre ventana nueva"><span class="tit">GitHub</span></a></li>
+		</ul>
+	</div>
+	
+	<div class="homePie copyright">
+		<address aria-label='Dirección INE'>
+			<span>
+				&copy; 2026 <a href="https://www.ine.es/" rel="author cc:attributionURL dct:creator" property="cc:attributionName">INE. Instituto Nacional de Estadística</a>			
+				<a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;" title ="Este sitio web y su contenido están bajo licencia CC BY-SA 4.0">
+					<i class="ii ii-cc ii-normal"></i>
+					<i class="ii ii-by ii-normal"></i>
+				</a>
+			</span>
+			<abbr>Avda. Manoteras, 52 - 28050 - Madrid - España</abbr>
+			<span><a class='phone' href='tel:+34915839100'>Tlf: (+34) 91 583 91 00</a></span>
+		</address>
+	</div>
+	</div>
+		<!-- boton subir -->
+		
+		<button class="ir-arriba" aria-label="Botón para volver arriba" title="Volver arriba">
+			<i class="ii ii-caret-up"></i>
+		</button>
+			
+		<!-- fin boton subir -->
+	</footer>
+	
+		
+			
+			
+			
+			
+			
+		</div>
+		
+		
+		<!-- Codigo de seguimiento de Google Analytics  -->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script >
+	var script = document.createElement('script');
+       script.defer = true;
+	script.src = 'https://www.googletagmanager.com/gtag/js?id=UA-19028967-1';
+	document.body.append(script);	window.dataLayer = window.dataLayer || [];
+	function gtag(){dataLayer.push(arguments);}
+	gtag('js', new Date());
+ 
+	gtag('config', 'UA-19028967-1');
+</script>
+		<script src='/menus/_b/js/politicaCookies.js' ></script>
+		
+		
+		
+<script>
+	let idioma= "es";
+	let p_consulMap = ""=="1" || ""=="true";
+	let scrollGraphEnabled = false;
+	let t3Force = "&cc=130";
+	let p_mapaEnabled = "1"=="1" || "1"=="true" ;	
+	let txtMetadatos = 'Metodología';
+	let param_widget_code = false;
+	let param_widgetTab = false;
+	let param_widgetInf = false;
+	let param_widgetGra = false;
+	let param_widgetMap = false;
+	let valRaiz="";
+	let numTotalCeldasDat = 3;
+	let baseUrl = "t=9958";
+	let lastChk = "value70243-438378";
+	let notas = "3";
+	let hayMapa = false;
+	let vartipoMapa = "";
+	let msgjs = "";
+	
+	
+	let listaVariables = [70243,70244,70246];
+	
+	let listaVariablesNombre = ['Sexo','Edad','Tasa de riesgo de pobreza'];
+	
+	
+	
+	function getVisualObj(){
+		return {
+    area: typeof wArea !== "undefined" ? wArea : [document.getElementById("DivMapa")?.getBoundingClientRect().width, document.getElementById("DivMapa")?.getBoundingClientRect().height],
+    divDestino : typeof mapId !== "undefined" ? mapId : "DivMapa",
+    tituloDestino: "tituloMapa",
+    idMapa : "map" + vartipoMapa,
+    titulo: "",                                        
+    urlSVGJson: (typeof wmIne !== "undefined" ? wmIne : "") + "/wstempus/geosvg/ES/CONTORNOS/" + vartipoMapa+ ".svg" +"?anyo=" + (document.querySelector('input[name="oper"]')?.value === '353' ? parseInt(AnyoMapa) + 1 : AnyoMapa) + "&per=1&vraiz=" + valRaiz + "&varBase=" + vartipoMapa + t3Force,
+    urlSVGDefJson: (typeof wmIne !== "undefined" ? wmIne : "") + "/menus/js/mapasINE/mapas/"+vartipoMapa+".svg",
+    urlDataJson: typeof wmServ !== "undefined" ? wmServ +"MapaJsonServlet.htm?t=9958" : "MapaJsonServlet.htm?t=9958",                    
+    urlDatajsonPOST:serializedData,
+    sepMil: ".",
+    sepDec: ",",
+    intervalos: intervalos,
+    colorMapa: colorMapa,
+    declegend: declegend,
+    zoom: typeof zoom !== "undefined" ? null : null
+};
+	}
+	
+</script>
+
+	</body>
+</html>

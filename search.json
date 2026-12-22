@@ -1,0 +1,227 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Somos Aitana Briz, Marta Huerta y Aitana Sánchez.\nEsta web sirve para presentar el trabajo en equipo para la asignatura “Programación y manejo de datos en la era del Big Data”, optativa de GECO en la Facultad de Economía de la Universidad de Valencia.\nLa web de la asignatura la podréis encontrar aquí.\nA través de este proyecto queremos analizar la relación entre la desigualdad de género y el riesgo de pobreza en España, prestando especial atención a las diferencias existentes entre ambos sexos y a los factores que pueden contribuir a explicar esta situación.\nEl trabajo puede verse aquí y aquí podrás encontrar las slides."
+  },
+  {
+    "objectID": "index.html#bienvenidos-a-nuestro-trabajo",
+    "href": "index.html#bienvenidos-a-nuestro-trabajo",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Somos Aitana Briz, Marta Huerta y Aitana Sánchez.\nEsta web sirve para presentar el trabajo en equipo para la asignatura “Programación y manejo de datos en la era del Big Data”, optativa de GECO en la Facultad de Economía de la Universidad de Valencia.\nLa web de la asignatura la podréis encontrar aquí.\nA través de este proyecto queremos analizar la relación entre la desigualdad de género y el riesgo de pobreza en España, prestando especial atención a las diferencias existentes entre ambos sexos y a los factores que pueden contribuir a explicar esta situación.\nEl trabajo puede verse aquí y aquí podrás encontrar las slides."
+  },
+  {
+    "objectID": "trabajo.html",
+    "href": "trabajo.html",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Mostrar / ocultar código\nSys.setenv(VROOM_SHOW_PROGRESS = \"false\")\noptions(readr.show_progress = FALSE, vroom.show_progress = FALSE)\nlibrary(tidyverse)\nlibrary(janitor)\nlibrary(eurostat)\nlibrary(dplyr)\n\n# Colores y tema comunes a todos los gráficos\ncol_sexo &lt;- c(\"Hombres\" = \"#1F77B4\", \"Mujeres\" = \"#C2185B\")\n\ntheme_set(theme_minimal(base_size = 12) +\n            theme(legend.position = \"bottom\",\n                  plot.title = element_text(face = \"bold\")))"
+  },
+  {
+    "objectID": "trabajo.html#quarto",
+    "href": "trabajo.html#quarto",
+    "title": "trabajo.qmd",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.",
+    "crumbs": [
+      "Inicio",
+      "Análisis"
+    ]
+  },
+  {
+    "objectID": "trabajo.html#running-code",
+    "href": "trabajo.html#running-code",
+    "title": "trabajo.qmd",
+    "section": "2 Running Code",
+    "text": "2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed).",
+    "crumbs": [
+      "Inicio",
+      "Análisis"
+    ]
+  },
+  {
+    "objectID": "SCRIPT FINAL.html",
+    "href": "SCRIPT FINAL.html",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "SCRIPT FINAL.html#quarto",
+    "href": "SCRIPT FINAL.html#quarto",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "SCRIPT FINAL.html#running-code",
+    "href": "SCRIPT FINAL.html#running-code",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "2 Running Code",
+    "text": "2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
+    "objectID": "trabajo.html#fuentes-de-datos",
+    "href": "trabajo.html#fuentes-de-datos",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "2.1 Fuentes de datos",
+    "text": "2.1 Fuentes de datos\nLos datos proceden de dos fuentes oficiales. Del INE hemos utilizado la Encuesta de Condiciones de Vida (ECV), de la que hemos obtenido la tasa de riesgo de pobreza por sexo y por tipo de hogar, además de las tablas de tasa de empleo por sexo y de salario por sexo, jornada y decil. De Eurostat hemos obtenido la tasa de riesgo de pobreza por sexo de España y de la UE-27 (tabla ilc_li02), con el umbral del 60 % de la mediana de los ingresos.\nEl periodo de análisis es 2008-2025, aunque no todas las series llegan hasta el final: la tasa de empleo termina en 2023 (con los datos de 2021 a 2023 provisionales), el salario en 2024 y la serie de la UE-27 solo está disponible desde 2013."
+  },
+  {
+    "objectID": "trabajo.html#limpieza-de-datos",
+    "href": "trabajo.html#limpieza-de-datos",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "2.2 Limpieza de datos",
+    "text": "2.2 Limpieza de datos\nLos archivos del INE han sido descargados desde INEbase en formato .csv y los datos de Eurostat han sido importados directamente del paquete eurostat.\nEn todas las tablas se han conservado como factor común el períiodo de 2008-2025, aunque algunas no presentan datos para todos los años, como es el caso de los datos sobre el riesgo de pobreza en personas empleadas, que comienza en 2013, o la evolución de la tasa de empleo por sexo, que solo incluye datos hasta el 2023.\nA partir de la recopilación de tablas, se han podido calcular tres brechas: la de pobreza (mujeres menos hombres), la de empleo (hombres menos mujeres), ambas en puntos porcentuales, y la salarial (porcentaje menos que ganan las mujeres respecto a los hombres); haciendo una comparativa con la evolución de las tres en el período analizado.\n\n\nMostrar / ocultar código\n# ---- Parámetros ----\nyear_min &lt;- 2008\nyear_max &lt;- 2025\nen_rango &lt;- function(x) between(x, year_min, year_max)\n\ndir_datos &lt;- \"datos\"\narchivos &lt;- c(\n  pobreza_edad  = \"riesgo_pobreza_edad_sexo_2.csv\",\n  pobreza_hogar = \"riesgo_pobreza_tipo_hogar_2.csv\",\n  empleo        = \"tasa_empleo_sexo_periodo.csv\",\n  salarios      = \"salario_jornada_sexo_decil.csv\"\n)\nrutas &lt;- setNames(file.path(dir_datos, archivos), names(archivos))\n\n# ---- Comprobación: los archivos existen y no son páginas web ----\nstopifnot(\"Falta algún archivo en datos/\" = all(file.exists(rutas)))\n\nes_html &lt;- function(ruta) {\n  primeras &lt;- readLines(ruta, n = 5, warn = FALSE, encoding = \"UTF-8\")\n  any(str_detect(primeras, \"&lt;!DOCTYPE|&lt;html|&lt;script\"))\n}\nhtml &lt;- map_lgl(rutas, es_html)\nif (any(html)) {\n  stop(\"Estos archivos son HTML, no CSV: \", paste(names(rutas)[html], collapse = \", \"))\n}\n\n# ---- Funciones auxiliares ----\n# Lectura común a las tablas del INE: todo como texto y la columna \"Total\"\n# (el dato) se convierte a número (coma decimal, punto de miles; \"..\" = NA)\nloc &lt;- locale(decimal_mark = \",\", grouping_mark = \".\", encoding = \"UTF-8\")\n\nleer &lt;- function(ruta) {\n  read_delim(ruta, delim = \";\", locale = loc,\n             col_types = cols(.default = col_character()),\n             show_col_types = FALSE) |&gt;\n    clean_names() |&gt;\n    mutate(valor = parse_number(total, na = c(\"\", \"..\", \"-\"), locale = loc)) |&gt;\n    select(-total)\n}\n\n# Falla si hay filas repetidas en las claves\nsin_duplicados &lt;- function(df, ...) {\n  n_dup &lt;- df |&gt; count(..., name = \".n\") |&gt; filter(.n &gt; 1) |&gt; nrow()\n  stopifnot(\"Hay filas duplicadas\" = n_dup == 0)\n  invisible(df)\n}\n\n# ---- INE: riesgo de pobreza por edad y sexo (nos quedamos con el total) ----\npobreza_edad &lt;- leer(rutas[[\"pobreza_edad\"]]) |&gt;\n  rename(indicador = 3) |&gt;\n  filter(str_detect(indicador, \"^Tasa de riesgo de pobreza \\\\(renta\")) |&gt;\n  mutate(periodo = as.integer(periodo)) |&gt;\n  filter(en_rango(periodo), edad == \"Total\") |&gt;\n  select(sexo, edad, periodo, valor) |&gt;\n  drop_na(valor)\n\n# ---- INE: riesgo de pobreza por tipo de hogar (sin \"No consta\") ----\npobreza_hogar_limpio &lt;- leer(rutas[[\"pobreza_hogar\"]]) |&gt;\n  rename(indicador = 2) |&gt;\n  filter(str_detect(indicador, \"^Tasa de riesgo de pobreza \\\\(renta\"),\n         tipo_de_hogar != \"No consta\") |&gt;\n  mutate(year = as.integer(periodo)) |&gt;\n  filter(en_rango(year)) |&gt;\n  select(tipo_de_hogar, year, valor) |&gt;\n  drop_na(valor)\n\n# ---- INE: tasa de empleo por sexo (2021-2023 provisionales) ----\nempleo &lt;- leer(rutas[[\"empleo\"]]) |&gt;\n  mutate(provisional = str_detect(periodo, \"\\\\*\"),\n         periodo     = as.integer(str_remove(periodo, \"\\\\*\")),\n         sexo        = if_else(sexo == \"Total\", \"Ambos sexos\", sexo)) |&gt;\n  filter(en_rango(periodo)) |&gt;\n  select(sexo, periodo, valor, provisional) |&gt;\n  drop_na(valor)\n\n# ---- INE: salario por jornada, sexo y decil ----\nsalarios_limpio &lt;- leer(rutas[[\"salarios\"]]) |&gt;\n  rename(jornada = tipo_de_jornada) |&gt;\n  mutate(year  = as.integer(periodo),\n         sexo  = if_else(sexo == \"Total\", \"Ambos sexos\", sexo),\n         decil = factor(decil, levels = c(\"Total\", as.character(1:10)))) |&gt;\n  filter(en_rango(year)) |&gt;\n  select(jornada, sexo, decil, year, valor) |&gt;\n  drop_na(valor)\n\n# ---- Eurostat: riesgo de pobreza por sexo, España y UE-27 (ilc_li02) ----\n\n#Descarga la tabla de riesgo de pobreza; el año viene como número\ndf_pobreza &lt;- suppressMessages(get_eurostat(\"ilc_li02\", time_format = \"num\"))\n# Eurostat da varias cifras por país, sexo y año (media o mediana; umbrales\n# 40, 50, 60 y 70 %). Nos quedamos con la oficial: mediana y 60 %.\ncodigo_eurostat &lt;- function(df, columna, patron) {\n  # Diccionario de la columna, solo con los códigos presentes en la tabla\n  cand &lt;- get_eurostat_dic(columna) |&gt;\n    filter(code_name %in% unique(df[[columna]]))\n  # Buscamos el texto, sin distinguir mayúsculas\n  hit &lt;- cand |&gt; filter(str_detect(full_name, regex(patron, ignore_case = TRUE)))\n  # Si no hay exactamente un resultado, muestra las opciones y se detiene\n  if (nrow(hit) != 1) {\n    print(cand, n = Inf)\n    stop(\"No se identifica un único código para '\", columna, \"'.\")\n  }\n  hit$code_name   # devuelve el código\n}\n\ncod_mediana &lt;- codigo_eurostat(df_pobreza, \"statinfo\", \"median\")\ncod_umbral  &lt;- \"B_60\"   # umbral del 60 %\n\ndf_pobreza_sexo_filtrado_UE_ESP &lt;- df_pobreza |&gt;\n  filter(geo %in% c(\"ES\", \"EU27_2020\"),      # España y UE-27\n         unit == \"PC\",                       # porcentaje\n         age == \"TOTAL\",                     # todas las edades\n         sex %in% c(\"M\", \"F\"),              # hombres y mujeres\n         statinfo == cod_mediana,\n         rskpovth == cod_umbral,\n         en_rango(TIME_PERIOD)) |&gt;\n  select(geo, sex, TIME_PERIOD, values) |&gt;  # columnas que usamos\n  drop_na(values) |&gt;                        # quitamos datos vacíos\n  arrange(geo, TIME_PERIOD, sex)            # ordena\n\n# ---- Brechas de género ----\n# Pobreza (mujeres - hombres, puntos porcentuales)\nbrecha_total &lt;- pobreza_edad |&gt;\n  filter(edad == \"Total\", sexo %in% c(\"Hombres\", \"Mujeres\")) |&gt;\n  select(periodo, sexo, valor) |&gt;          # una columna por sexo\n  pivot_wider(names_from = sexo, values_from = valor) |&gt;\n  mutate(brecha_pp = Mujeres - Hombres,\n         ratio     = Mujeres / Hombres)\n\n# Empleo (hombres - mujeres, puntos porcentuales)\nbrecha_empleo &lt;- empleo |&gt;\n  filter(sexo %in% c(\"Hombres\", \"Mujeres\")) |&gt;\n  select(periodo, sexo, valor, provisional) |&gt;\n  pivot_wider(names_from = sexo, values_from = valor) |&gt;\n  mutate(brecha_pp = Hombres - Mujeres)\n\n# Salarial (% que ganan menos las mujeres que los hombres)\nbrecha_salarial_year &lt;- salarios_limpio |&gt;\n  filter(jornada == \"Total\", decil == \"Total\", sexo %in% c(\"Hombres\", \"Mujeres\")) |&gt;\n  select(year, sexo, valor) |&gt;\n  pivot_wider(names_from = sexo, values_from = valor) |&gt;\n  mutate(brecha_pct = (Hombres - Mujeres) / Hombres * 100)\n\n# ---- Comprobación: sin filas duplicadas ----\nsin_duplicados(pobreza_edad,                    sexo, edad, periodo)\nsin_duplicados(pobreza_hogar_limpio,            tipo_de_hogar, year)\nsin_duplicados(empleo,                          sexo, periodo)\nsin_duplicados(salarios_limpio,                 jornada, sexo, decil, year)\nsin_duplicados(df_pobreza_sexo_filtrado_UE_ESP, geo, sex, TIME_PERIOD)\n\nrm(df_pobreza, loc)\n\n# ---- Preparación datos para los mapas ----\n#| label: datos-pobreza-ccaa\n#| include: false\n\n# `loc` se borra al final del chunk de limpieza, así que se vuelve a definir\nloc &lt;- locale(decimal_mark = \",\", grouping_mark = \".\", encoding = \"UTF-8\")\n\nruta_ccaa &lt;- file.path(\"datos\", \"riesgo_pobreza_CCAA.csv\")\nstopifnot(\"Falta datos/riesgo_pobreza_CCAA.csv\" = file.exists(ruta_ccaa))\n\nraw_ccaa &lt;- leer(ruta_ccaa)\n\n# Se identifican las columnas por su contenido\ncol_ccaa &lt;- names(raw_ccaa)[\n  map_lgl(raw_ccaa, ~ any(str_detect(as.character(.x), \"Andaluc\"), na.rm = TRUE))\n][1]\n\ncol_ind &lt;- names(raw_ccaa)[\n  map_lgl(raw_ccaa, ~ any(str_detect(as.character(.x),\n                                     \"^Tasa de riesgo de pobreza\"), na.rm = TRUE))\n][1]\n\nstopifnot(\"No encuentro la columna de CCAA\"       = !is.na(col_ccaa),\n          \"No encuentro la columna del indicador\" = !is.na(col_ind))\n\n# Nombres de las CCAA tal y como aparecen en mapSpain\nrecode_ccaa &lt;- c(\"Asturias, Principado de\"     = \"Asturias\",\n                 \"Balears, Illes\"              = \"Baleares\",\n                 \"Madrid, Comunidad de\"        = \"Madrid\",\n                 \"Murcia, Región de\"           = \"Murcia\",\n                 \"Navarra, Comunidad Foral de\" = \"Navarra\",\n                 \"Rioja, La\"                   = \"La Rioja\")\n\ndf_pobreza_CCAA &lt;- raw_ccaa |&gt;\n  rename(ccaa = all_of(col_ccaa), indicador = all_of(col_ind)) |&gt;\n  filter(str_detect(indicador, \"^Tasa de riesgo de pobreza \\\\(renta\")) |&gt;\n  mutate(periodo = as.integer(periodo),\n         ccaa = str_remove(ccaa, \"^\\\\d+ \"),\n         ccaa = recode(ccaa, !!!recode_ccaa)) |&gt;\n  filter(ccaa != \"Total Nacional\") |&gt;\n  select(ccaa, periodo, valor)\n\nfs::dir_create(\"./cache_mapas\")\nmapSpain::esp_set_cache_dir(\"./cache_mapas\", verbose = FALSE)\n\nnombres_ccaa &lt;- mapSpain::esp_codelist |&gt;\n  distinct(codauto, ccaa = ine.ccaa.name) |&gt;\n  mutate(ccaa = recode(ccaa, !!!recode_ccaa))\n\n# Último año con datos\nyear_pob &lt;- df_pobreza_CCAA |&gt; drop_na(valor) |&gt; pull(periodo) |&gt; max()\n\ndatos_pob &lt;- df_pobreza_CCAA |&gt;\n  filter(periodo == year_pob) |&gt;\n  left_join(nombres_ccaa, by = \"ccaa\")\n\nstopifnot(\"Hay CCAA sin código en mapSpain\" = !any(is.na(datos_pob$codauto)))\n\ngeo_pob &lt;- mapSpain::esp_get_ccaa(moveCAN = TRUE, epsg = 4326) |&gt;\n  select(codauto) |&gt;\n  left_join(datos_pob |&gt; select(codauto, ccaa, valor), by = \"codauto\")"
+  },
+  {
+    "objectID": "trabajo.html#riesgo-de-pobreza-por-sexo-españa-y-ue-27",
+    "href": "trabajo.html#riesgo-de-pobreza-por-sexo-españa-y-ue-27",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "3.1 Riesgo de pobreza por sexo: España y UE-27",
+    "text": "3.1 Riesgo de pobreza por sexo: España y UE-27\n\n\nMostrar / ocultar código\n# Creamos etiquetas claras de país, sexo y serie\ndf_g3 &lt;- df_pobreza_sexo_filtrado_UE_ESP |&gt;\n  transmute(\n    geo,\n    TIME_PERIOD,\n    values,\n    sexo  = if_else(sex == \"M\", \"Hombres\", \"Mujeres\"),\n    pais  = if_else(geo == \"ES\", \"España\", \"UE-27\"),\n    serie = paste(pais, \"-\", sexo)\n  )\n\ndf_es    &lt;- df_g3 |&gt; filter(geo == \"ES\")         # capa de España\ndf_ue    &lt;- df_g3 |&gt; filter(geo == \"EU27_2020\")  # capa de la UE\n \nyears_ue &lt;- sort(unique(df_g3$TIME_PERIOD))\n\ng3 &lt;- ggplot() +\n  # Barras exteriores (anchas): España\n  geom_col(\n    data = df_es,\n    aes(x = TIME_PERIOD, y = values, fill = serie, group = sexo),\n    position = position_dodge(width = 0.8),\n    width = 0.72, alpha = 0.75\n  ) +\n  # Barras interiores (estrechas): UE-27\n  geom_col(\n    data = df_ue,\n    aes(x = TIME_PERIOD, y = values, fill = serie, group = sexo),\n    position = position_dodge(width = 0.8),\n    width = 0.42\n  ) +\n  # Valor de España (encima de la barra)\n  geom_text(\n    data = df_es,\n    aes(x = TIME_PERIOD, y = values, label = sprintf(\"%.1f\", values), group = sexo),\n    position = position_dodge(width = 0.8),\n    vjust = -0.35, size = 2.4, fontface = \"bold\", color = \"#222222\"\n  ) +\n  # Valor de la UE-27 (dentro de la barra interior)\n  geom_text(\n    data = df_ue,\n    aes(x = TIME_PERIOD, y = values, label = sprintf(\"%.1f\", values), group = sexo),\n    position = position_dodge(width = 0.8),\n    vjust = 1.45, size = 2.2, fontface = \"bold\", color = \"white\"\n  ) +\n  scale_fill_manual(\n    values = c(\n      \"España - Hombres\" = \"#5DADE2\",\n      \"UE-27 - Hombres\"  = \"#1B4F72\",\n      \"España - Mujeres\" = \"#F1948A\",\n      \"UE-27 - Mujeres\"  = \"#922B21\"\n    )\n  ) +\n  scale_x_continuous(breaks = years_ue) +\n  scale_y_continuous(\n    labels = function(x) paste0(x, \"%\"),\n    expand = expansion(mult = c(0, 0.12))\n  ) +\n  labs(\n    title = \"Riesgo de pobreza por sexo: España y UE-27\",\n    x = NULL, y = \"% de la población\", fill = NULL,\n    caption = \"Fuente: Eurostat (ilc_li02). Umbral: 60 % de la mediana.\"\n  ) +\n  theme_minimal(base_size = 11) +\n  theme(\n    plot.title = element_text(face = \"bold\", size = 14),\n    axis.text.x = element_text(size = 9, face = \"bold\"),\n    legend.position = \"bottom\",\n    panel.grid.minor = element_blank(),\n    panel.grid.major.x = element_blank()\n  )\n\ng3\n\n\n\n\n\n\n\n\n\nEl gráfico compara la tasa de riesgo de pobreza (umbral del 60 % de la mediana de ingresos) de hombres y mujeres en España y en la UE-27 entre 2008 y 2025. Las barras anchas y claras representan a España, y las estrechas y oscuras, a la UE-27 (azul para los hombres y rojo para las mujeres). La serie europea solo aparece desde 2013, por lo que en los primeros cinco años solo se muestra España.\nEntre 2008 y 2012 la brecha de género en España se reduce de forma progresiva. En 2008 la tasa de las mujeres (21,2 %) supera en 2,8 puntos a la de los hombres (18,4 %), pero en 2012 ambas casi coinciden (20,9 % y 20,7 %). Esta convergencia no se debe a una mejora de la situación de las mujeres, cuya tasa apenas cambia, sino al empeoramiento de los hombres, cuya tasa sube más de dos puntos. Es coherente con los efectos de la crisis de 2008, que destruyó empleo sobre todo en sectores muy masculinizados como la construcción y la industria.\nEntre 2013 y 2016 la relación se invierte: el riesgo de pobreza de los hombres es superior al de las mujeres. En 2013 es del 20,9 % frente al 19,9 %, y en 2016 los hombres alcanzan el máximo de toda la serie (22,6 %, frente al 22,1 % de las mujeres). En estos años los hombres españoles se sitúan entre 4 y 6 puntos por encima de los europeos, cuya tasa ronda el 16-17 %.\nA partir de 2017 las mujeres vuelven a tener un riesgo mayor, con una brecha que se mueve entre 0,9 y 1,7 puntos y que alcanza en 2025 su valor más alto desde 2008 (20,3 % frente a 18,6 %). Tras el repunte de 2021, la tasa de ambos sexos desciende, y en 2025 los hombres vuelven prácticamente al nivel de 2008. En la UE-27 la brecha de género es estable, de entre uno y uno y medio puntos, sin una tendencia clara. Por tanto, la brecha española actual es parecida a la europea, pero el nivel de pobreza sigue siendo unos 3 puntos más alto para los dos sexos.\nConviene interpretar estas cifras con cautela. La tasa de riesgo de pobreza se calcula con la renta del hogar, de modo que las personas que viven en pareja comparten la misma situación. Por eso la brecha de género en pobreza es mucho menor que en empleo o en salarios, y no mide la desigualdad individual de ingresos. Además, al ser un umbral relativo, durante la crisis la caída de la mediana pudo contener la subida de las tasas."
+  },
+  {
+    "objectID": "trabajo.html#riesgo-de-pobreza-por-tipo-de-hogar",
+    "href": "trabajo.html#riesgo-de-pobreza-por-tipo-de-hogar",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "3.2 Riesgo de pobreza por tipo de hogar",
+    "text": "3.2 Riesgo de pobreza por tipo de hogar\n\n\nMostrar / ocultar código\ng6 &lt;- pobreza_hogar_limpio |&gt;\n  filter(tipo_de_hogar != \"Total\") |&gt;    # quita el total\n\n  drop_na(valor) |&gt;\n  ggplot(aes(x = year, y = valor, color = tipo_de_hogar, group = tipo_de_hogar)) +\n  geom_line(linewidth = 1.1) +          # una línea por tipo de hogar\n  geom_point(size = 2) +                # un punto por año\n  scale_x_continuous(breaks = seq(2008, 2025, by = 1)) +  # todos los años\n  scale_color_brewer(palette = \"Dark2\") +    # colores\n  labs(\n    title = \"Evolución del riesgo de pobreza por tipo de hogar (2008–2025)\",\n    subtitle = \"Porcentaje de la población en riesgo de pobreza según la composición del hogar\",\n    x = NULL, y = \"% de la población\", color = NULL,\n    caption = \"Fuente: INE, ECV\"\n  ) +\n  theme_minimal(base_size = 11) +\n  theme(\n    plot.title = element_text(face = \"bold\", size = 13, margin = margin(b = 4)),\n    plot.subtitle = element_text(color = \"gray35\", size = 10, margin = margin(b = 12)),\n    plot.caption = element_text(color = \"gray50\", size = 8, margin = margin(t = 10)),\n    legend.position = \"bottom\",\n    legend.text = element_text(size = 8.5),\n    axis.text.x = element_text(angle = 45, hjust = 1),\n    panel.grid.minor = element_blank(),\n    panel.grid.major.x = element_line(linetype = \"dashed\", color = \"gray88\")\n  ) +\n  guides(color = guide_legend(nrow = 2, byrow = TRUE))   # leyenda en dos filas\n\ng6\n\n\n\n\n\n\n\n\n\nEl gráfico muestra la evolución del riesgo de pobreza según la composición del hogar. La variable de sexo no aparece directamente, pero es clave para leer el resultado: los hogares monoparentales están encabezados mayoritariamente por mujeres.\nEl grupo más vulnerable es, con mucha diferencia, el de un adulto con uno o más niños dependientes. Parte del 36,8 % en 2008, alcanza su máximo en 2010 (en torno al 49 %) y desde entonces oscila entre el 37 % y el 45 %. En 2025 se sitúa en el 43,5 %, es decir, más de cuatro de cada diez personas que viven en estos hogares están en riesgo de pobreza. Es una cifra al menos 18 puntos superior a la de cualquier otro tipo de hogar, y no ha dejado de estar en esos niveles en ningún momento del periodo, ni siquiera en las fases de mayor recuperación económica.\nEl hogar unipersonal presenta una caída brusca entre 2011 (27,8 %) y 2012 (20,5 %), y se mantiene cerca del 20 % hasta 2019. En 2020 y 2021 repunta hasta el 25-27 % y se queda en el 25 % en 2025. Algo parecido ocurre con los otros hogares con niños dependientes: suben del 22,6 % en 2011 al 28 % en 2012 y se estabilizan en torno al 30 % hasta 2021. En 2022 bajan al 25,8 % y llegan al 22,5 % en 2024, convergiendo con los hogares de dos adultos con niños, que se mantienen estables entre el 22 % y el 26 %. Esta bajada reciente puede relacionarse con la recuperación económica y con prestaciones como el Ingreso Mínimo Vital (aprobado en 2020), aunque estos datos no permiten confirmarlo. Los saltos de 2011 a 2012 conviene leerlos con cautela, y los efectos de la COVID-19 podrían aparecer con retraso, porque la ECV mide la renta del año anterior.\nEn el otro extremo están los hogares sin niños. Los de dos adultos sin niños bajan del 17,9 % al 13,7 %, y los otros hogares sin niños, que suben hasta casi el 17 % en 2015, terminan en el 9,3 %, cerca de los valores de 2008.\nEn conclusión, el riesgo de pobreza depende sobre todo de la presencia de niños y del número de adultos que aportan ingresos. Los hogares con un solo adulto y menores a cargo, mayoritariamente de mujeres, concentran el riesgo más alto, más estable y más resistente a la recuperación económica."
+  },
+  {
+    "objectID": "trabajo.html#brecha-de-género-en-el-empleo",
+    "href": "trabajo.html#brecha-de-género-en-el-empleo",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "3.3 Brecha de género en el empleo",
+    "text": "3.3 Brecha de género en el empleo\n\n\nMostrar / ocultar código\ndatos_g8 &lt;- empleo |&gt;\n  filter(sexo %in% c(\"Hombres\", \"Mujeres\"))\n\nbrecha_df &lt;- brecha_empleo |&gt;\n  select(periodo, Hombres, Mujeres, brecha = brecha_pp)\n\nyear_ini &lt;- min(datos_g8$periodo)     # 2008\nyear_fin &lt;- max(datos_g8$periodo)     # 2023 (la serie del INE acaba ahí)\n\npuntos_clave  &lt;- datos_g8 |&gt; filter(periodo %in% c(year_ini, 2013, year_fin))\netiquetas_fin &lt;- datos_g8 |&gt; filter(periodo == year_fin)\n\ny_min &lt;- floor(min(datos_g8$valor)) - 3\ny_max &lt;- ceiling(max(datos_g8$valor)) + 3\n\nfila_2013 &lt;- brecha_df |&gt; filter(periodo == 2013)\n\ng8 &lt;- ggplot() +\n  # 1. Área sombreada = brecha\n  geom_ribbon(data = brecha_df,\n              aes(x = periodo, ymin = Mujeres, ymax = Hombres),\n              fill = \"gray75\", alpha = 0.25) +\n  # 2. Hitos: crisis 2008 y COVID-19 2020 (rótulos abajo, para no tapar las etiquetas)\n  geom_vline(xintercept = c(2008, 2020), linetype = \"dashed\",\n             color = \"gray60\", linewidth = 0.5) +\n  annotate(\"text\", x = 2008.2, y = y_min + 0.5, label = \"Crisis\\n2008\",\n           hjust = 0, vjust = 0, size = 3, color = \"gray40\", lineheight = 0.9) +\n  annotate(\"text\", x = 2020.2, y = y_min + 0.5, label = \"COVID-19\",\n           hjust = 0, vjust = 0, size = 3, color = \"gray40\") +\n  # 3. Líneas y puntos\n  geom_line(data = datos_g8,\n            aes(x = periodo, y = valor, color = sexo, group = sexo),\n            linewidth = 1.2) +\n  geom_point(data = datos_g8,\n             aes(x = periodo, y = valor, color = sexo),\n             size = 2.2) +\n  # 4. Números solo en años clave\n  geom_text(data = puntos_clave,\n            aes(x = periodo, y = valor, label = paste0(valor, \"%\"), color = sexo,\n                vjust = ifelse(sexo == \"Hombres\", -1.1, 1.8)),\n            size = 3.2, fontface = \"bold\", show.legend = FALSE) +\n  # 5. Etiquetas directas al final (sustituyen la leyenda)\n  geom_text(data = etiquetas_fin,\n            aes(x = year_fin + 0.3, y = valor, label = sexo, color = sexo),\n            hjust = 0, size = 3.8, fontface = \"bold\", show.legend = FALSE) +\n  # 6. Brecha en el centro del área (2013)\n  annotate(\"text\", x = 2013, y = (fila_2013$Hombres + fila_2013$Mujeres) / 2,\n           label = paste0(\"Brecha:\\n\", round(fila_2013$brecha, 1), \" pp\"),\n           size = 3, color = \"gray25\", fontface = \"italic\", lineheight = 0.9) +\n  scale_x_continuous(breaks = seq(year_ini, year_fin, by = 1),\n                     limits = c(year_ini - 0.3, year_fin + 2)) +\n  scale_y_continuous(limits = c(y_min, y_max),\n                     labels = function(x) paste0(x, \"%\")) +\n  scale_color_manual(values = col_sexo) +\n  labs(\n    title = paste0(\"Evolución de la tasa de empleo por sexo en España (\",\n                   year_ini, \"–\", year_fin, \")\"),\n    subtitle = \"El área sombreada muestra la brecha de género en puntos porcentuales (pp)\",\n    x = NULL, y = NULL,\n    caption = \"Fuente: INE. Los datos de 2021-2023 son provisionales.\"\n  ) +\n  theme_minimal(base_size = 11) +\n  theme(\n    legend.position = \"none\",\n    plot.title = element_text(face = \"bold\", size = 13.5, margin = margin(b = 4)),\n    plot.subtitle = element_text(color = \"gray35\", size = 10, margin = margin(b = 14)),\n    plot.caption = element_text(color = \"gray50\", size = 8.5, margin = margin(t = 10)),\n    axis.text.x = element_text(angle = 45, hjust = 1),\n    panel.grid.minor = element_blank(),\n    panel.grid.major.x = element_blank()\n  )\n\ng8\n\n\n\n\n\n\n\n\n\nEl gráfico muestra la tasa de empleo de hombres y mujeres entre 2008 y 2023. El área sombreada representa la brecha de género en puntos porcentuales, y las líneas verticales marcan el inicio de la crisis de 2008 y la pandemia de 2020.\nEn 2008 la brecha es muy elevada: los hombres tienen una tasa del 62,6 % y las mujeres del 44,4 %, 18,2 puntos de diferencia. Entre 2008 y 2013 la tasa de ambos sexos cae, pero de forma muy desigual. La masculina baja 13,2 puntos (hasta el 49,4 %) y la femenina 4,8 (hasta el 39,6 %), de modo que la brecha se reduce casi a la mitad (9,8 pp). Es una convergencia a la baja: la diferencia disminuye porque se destruyó mucho empleo masculino, no porque las mujeres trabajaran más. Esto es coherente con el peso de la construcción y la industria en la crisis.\nEntre 2014 y 2019 el empleo se recupera en ambos sexos, pero algo más rápido en los hombres (en torno al 56 % en 2019) que en las mujeres (cerca del 45 %). La brecha se ensancha ligeramente y se sitúa en torno a los 11 puntos. En 2020 la pandemia provoca una nueva caída de unos dos puntos en ambos grupos, sin diferencias llamativas entre ellos, y desde 2021 el empleo vuelve a crecer. En 2023 los hombres alcanzan el 57,1 % y las mujeres el 46,5 %, con una brecha de 10,6 puntos. Los datos de 2021 a 2023 son provisionales.\nComparando los extremos de la serie, la tasa femenina de 2023 supera en 2,1 puntos la de 2008, mientras que la masculina sigue 5,5 puntos por debajo. La brecha se ha reducido 7,6 puntos desde el inicio, pero casi todo ese avance se produjo hasta 2013-2015, y desde entonces se ha estancado en torno a los 10-11 puntos. Esto sugiere que la incorporación de las mujeres al empleo avanza, pero que persisten obstáculos estructurales, como el reparto de los cuidados, la parcialidad o la segregación por sectores."
+  },
+  {
+    "objectID": "trabajo.html#cuánto-se-han-reducido-las-brechas",
+    "href": "trabajo.html#cuánto-se-han-reducido-las-brechas",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "3.4 ¿Cuánto se han reducido las brechas?",
+    "text": "3.4 ¿Cuánto se han reducido las brechas?\n\n\nMostrar / ocultar código\nyears_g13 &lt;- c(2008, 2015, 2023)\n\nsintesis &lt;- brecha_total |&gt;\n  select(periodo, pobreza = brecha_pp) |&gt;\n  inner_join(brecha_empleo |&gt; select(periodo, empleo = brecha_pp), by = \"periodo\") |&gt;\n  inner_join(brecha_salarial_year |&gt; select(periodo = year, salarial = brecha_pct),\n             by = \"periodo\")\n\nstopifnot(\"Faltan años en 'sintesis' para g13\" =\n            all(years_g13 %in% sintesis$periodo))\n\ncomparativa_g13 &lt;- sintesis |&gt;\n  filter(periodo %in% years_g13) |&gt;\n  pivot_longer(cols = c(salarial, empleo, pobreza),\n               names_to = \"indicador\", values_to = \"valor\") |&gt;\n  mutate(\n    year = factor(periodo, levels = years_g13),\n    indicador = factor(\n      indicador,\n      levels = c(\"salarial\", \"empleo\", \"pobreza\"),\n      labels = c(\"Brecha salarial\\n(%)\",\n                 \"Brecha de empleo\\n(Hombres − Mujeres, pp)\",\n                 \"Brecha de pobreza\\n(Mujeres − Hombres, pp)\")\n    )\n  )\n\n# Cambio total 2008 -&gt; 2023 (las columnas se llaman `2008` y `2023`,\n# por eso van entre comillas invertidas)\ncambio_df &lt;- comparativa_g13 |&gt;\n  filter(year %in% c(\"2008\", \"2023\")) |&gt;\n  select(indicador, year, valor) |&gt;\n  pivot_wider(names_from = year, values_from = valor) |&gt;\n  mutate(\n    diff = `2023` - `2008`,\n    etiqueta_cambio = paste0(\n      ifelse(diff &gt; 0, \"+\", \"\"), round(diff, 1),\n      ifelse(grepl(\"salarial\", indicador), \" pts\", \" pp\")\n    )\n  )\n\nalturas_df &lt;- comparativa_g13 |&gt;\n  group_by(indicador) |&gt;\n  summarise(y_pos = max(valor) + 3.2, .groups = \"drop\")\n\ncambio_df &lt;- cambio_df |&gt; left_join(alturas_df, by = \"indicador\")\n\ny_lim_g13 &lt;- c(min(0, min(comparativa_g13$valor)) - 2.5,\n               max(cambio_df$y_pos) + 2)\n\n# Nota al pie: solo menciona valores negativos de pobreza si existen\nneg &lt;- comparativa_g13 |&gt;\n  filter(grepl(\"pobreza\", indicador), valor &lt; 0)\nnota_g13 &lt;- if (nrow(neg) &gt; 0) {\n  paste0(\"Fuente: INE. En pobreza, el valor negativo de \",\n         paste0(neg$periodo, \" (\", format(round(neg$valor, 1), decimal.mark = \",\"), \" pp)\",\n                collapse = \", \"),\n         \" indica mayor riesgo en hombres.\")\n} else {\n  \"Fuente: INE.\"\n}\n\ng13 &lt;- ggplot(comparativa_g13, aes(x = indicador, y = valor, fill = year)) +\n  geom_col(position = position_dodge(width = 0.78), width = 0.7, alpha = 0.95) +\n  geom_hline(yintercept = 0, color = \"gray35\", linewidth = 0.6) +\n  geom_text(\n    aes(label = paste0(round(valor, 1), ifelse(grepl(\"salarial\", indicador), \"%\", \" pp\")),\n        vjust = ifelse(valor &gt;= 0, -0.5, 1.4)),\n    position = position_dodge(width = 0.78),\n    size = 3.4, fontface = \"bold\", color = \"gray20\"\n  ) +\n  geom_label(\n    data = cambio_df,\n    aes(x = indicador, y = y_pos, label = paste0(\"2008→2023: \", etiqueta_cambio)),\n    inherit.aes = FALSE,\n    fill = \"#F3E5F5\", color = \"#4A148C\", fontface = \"bold\", size = 3.1,\n    label.padding = unit(0.25, \"lines\")\n  ) +\n  scale_fill_manual(\n    values = c(\"2008\" = \"#B0BEC5\", \"2015\" = \"#26A69A\", \"2023\" = \"#6A1B9A\"),\n    name = \"Año\"\n  ) +\n  scale_y_continuous(limits = y_lim_g13, expand = expansion(mult = c(0.02, 0.05))) +\n  labs(\n    title = \"¿Cuánto se han reducido las brechas de género en España?\",\n    subtitle = \"Evolución en tres momentos clave: 2008 (inicio), 2015 (punto medio) y 2023 (actual)\",\n    x = NULL, y = NULL,\n    caption = nota_g13\n  ) +\n  theme_minimal(base_size = 12) +\n  theme(\n    plot.title = element_text(face = \"bold\", size = 14.5, margin = margin(b = 4)),\n    plot.subtitle = element_text(color = \"gray35\", size = 10.5, margin = margin(b = 14)),\n    plot.caption = element_text(color = \"gray50\", size = 8.5, margin = margin(t = 12)),\n    legend.position = \"top\",\n    legend.justification = \"left\",\n    axis.text.x = element_text(face = \"bold\", size = 10.5, color = \"gray20\"),\n    axis.text.y = element_blank(),\n    panel.grid.major.y = element_line(color = \"gray90\", linetype = \"dashed\"),\n    panel.grid.minor = element_blank(),\n    panel.grid.major.x = element_blank()\n  )\n\ng13\n\n\n\n\n\n\n\n\n\nEl gráfico resume tres brechas de género en 2008, 2015 y 2023: la salarial (en porcentaje), la de empleo (hombres menos mujeres, en puntos porcentuales) y la de pobreza (mujeres menos hombres, en puntos porcentuales). Como los indicadores están en unidades distintas, conviene comparar su evolución dentro de cada grupo de barras y no entre grupos.\nLa brecha salarial pasa del 23 % en 2008 al 22,6 % en 2015 y al 16,4 % en 2023, una reducción de 6,6 puntos. El patrón es llamativo: casi todo el avance (unos 6,2 puntos) se produce después de 2015. Podría estar relacionado con las subidas del salario mínimo interprofesional y con la regulación de la igualdad retributiva de los últimos años, aunque estos datos no permiten atribuirlo a una causa concreta. Aun así, en 2023 las mujeres siguen ganando un 16,4 % menos que los hombres.\nLa brecha de empleo sigue el camino contrario: de 18,2 puntos en 2008 a 11 en 2015 y 10,6 en 2023 (−7,6 pp). Casi toda la mejora se produce antes de 2015 y, como se vio en el gráfico anterior, se debe en gran parte al hundimiento del empleo masculino durante la crisis. Desde 2015 apenas se reduce unas cuatro décimas.\nLa brecha de pobreza es la más pequeña y la menos estable. Pasa de 2,8 puntos en 2008 a −0,7 en 2015 (más riesgo en los hombres) y a 1,3 en 2023, con una reducción total de 1,5 puntos. Su evolución no es lineal, porque depende de cómo golpea cada etapa económica a cada sexo. Además, los datos más recientes del primer gráfico muestran que vuelve a crecer (1,5 puntos en 2024 y 1,7 en 2025), por lo que parte de lo ganado hasta 2023 se pierde. Como se calcula con la renta del hogar, esta brecha tiende a infravalorar la desigualdad real entre mujeres y hombres.\nEn conclusión, las tres brechas son menores que en 2008, pero ninguna ha desaparecido, y no se han reducido al mismo ritmo ni por las mismas razones. La de empleo avanzó sobre todo durante la crisis y está estancada, la salarial avanza más tarde y la de pobreza fluctúa con el ciclo económico. El mensaje general es de mejora, pero parcial."
+  },
+  {
+    "objectID": "trabajo.html#pobreza-por-comunidad-autónoma.",
+    "href": "trabajo.html#pobreza-por-comunidad-autónoma.",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "3.5 Pobreza por comunidad autónoma.",
+    "text": "3.5 Pobreza por comunidad autónoma.\n\n\nMostrar / ocultar código\nlibrary(tmap)\ntmap_mode(\"view\")\n\ntm_shape(geo_pob) +\n  tm_polygons(fill = \"valor\",\n              fill.scale = tm_scale_continuous(values = \"brewer.pu_rd\"),\n              fill.legend = tm_legend(title = \"% de población\"),\n              col = \"white\", lwd = 0.5,\n              id = \"ccaa\",\n              popup = tm_popup(vars = c(\"Riesgo de pobreza\" = \"valor\"),\n                               format = tm_label_format(digits = 1, suffix = \" %\"))) +\n  tm_title(paste(\"Tasa de riesgo de pobreza por CCAA,\", year_pob)) +\n  tm_credits(\"INE, ECV\")"
+  },
+  {
+    "objectID": "slides.html",
+    "href": "slides.html",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "La pobreza no afecta igual a todos los grupos de la población.\nAnalizamos la relación entre la brecha de género y el riesgo de pobreza en España.\nComparamos con la media europea.\nObjetivo: identificar los grupos con mayor riesgo de pobreza y exclusión social."
+  },
+  {
+    "objectID": "slides.html#introducción",
+    "href": "slides.html#introducción",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Introducción",
+    "text": "Introducción\n\nLa pobreza no afecta igual a todos los grupos de la población.\nAnalizamos la relación entre la brecha de género y el riesgo de pobreza en España.\nComparamos con la media europea.\nObjetivo: identificar los grupos con mayor riesgo de pobreza y exclusión social."
+  },
+  {
+    "objectID": "slides.html#datos-y-metodología",
+    "href": "slides.html#datos-y-metodología",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Datos y metodología",
+    "text": "Datos y metodología\n\nINE (ECV y tablas de empleo y salarios): pobreza, empleo y salario.\nEurostat (ilc_li02): pobreza en España y UE-27, umbral del 60 % de la mediana.\nPeriodo 2008-2025 (empleo hasta 2023, salarios hasta 2024, UE-27 desde 2013).\nTres brechas: pobreza, empleo y salarial."
+  },
+  {
+    "objectID": "slides.html#pobreza-por-sexo-españa-y-ue-27",
+    "href": "slides.html#pobreza-por-sexo-españa-y-ue-27",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Pobreza por sexo: España y UE-27",
+    "text": "Pobreza por sexo: España y UE-27"
+  },
+  {
+    "objectID": "slides.html#pobreza-por-sexo-ideas-clave",
+    "href": "slides.html#pobreza-por-sexo-ideas-clave",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Pobreza por sexo: ideas clave",
+    "text": "Pobreza por sexo: ideas clave\n\n2008-2012: la brecha se reduce porque empeoran los hombres.\n2013-2016: se invierte, con más riesgo en los hombres.\nDesde 2017 las mujeres vuelven a tener más riesgo: 20,3 % frente a 18,6 % en 2025.\nEspaña está unos 3 puntos por encima de la UE-27 en ambos sexos."
+  },
+  {
+    "objectID": "slides.html#pobreza-por-tipo-de-hogar",
+    "href": "slides.html#pobreza-por-tipo-de-hogar",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Pobreza por tipo de hogar",
+    "text": "Pobreza por tipo de hogar"
+  },
+  {
+    "objectID": "slides.html#tipo-de-hogar-ideas-clave",
+    "href": "slides.html#tipo-de-hogar-ideas-clave",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Tipo de hogar: ideas clave",
+    "text": "Tipo de hogar: ideas clave\n\nUn adulto con niños es el grupo más vulnerable: 43,5 % en 2025.\nEstos hogares están encabezados mayoritariamente por mujeres.\nLos hogares sin niños tienen menos riesgo, salvo los unipersonales (25 %)."
+  },
+  {
+    "objectID": "slides.html#brecha-de-empleo",
+    "href": "slides.html#brecha-de-empleo",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Brecha de empleo",
+    "text": "Brecha de empleo"
+  },
+  {
+    "objectID": "slides.html#empleo-ideas-clave",
+    "href": "slides.html#empleo-ideas-clave",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Empleo: ideas clave",
+    "text": "Empleo: ideas clave\n\nLa brecha pasa de 18,2 pp (2008) a 10,6 pp (2023).\nLa mejora se debe sobre todo a la caída del empleo masculino en la crisis.\nDesde 2015 está prácticamente estancada."
+  },
+  {
+    "objectID": "slides.html#cuánto-se-han-reducido-las-brechas",
+    "href": "slides.html#cuánto-se-han-reducido-las-brechas",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "¿Cuánto se han reducido las brechas?",
+    "text": "¿Cuánto se han reducido las brechas?"
+  },
+  {
+    "objectID": "slides.html#las-tres-brechas-ideas-clave",
+    "href": "slides.html#las-tres-brechas-ideas-clave",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Las tres brechas: ideas clave",
+    "text": "Las tres brechas: ideas clave\n\nSalarial: del 23 % al 16,4 %, sobre todo a partir de 2015.\nEmpleo: 7,6 puntos menos, casi todo durante la crisis.\nPobreza: la más pequeña y la menos estable.\nNinguna ha desaparecido."
+  },
+  {
+    "objectID": "slides.html#pobreza-por-comunidad-autónoma",
+    "href": "slides.html#pobreza-por-comunidad-autónoma",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Pobreza por comunidad autónoma",
+    "text": "Pobreza por comunidad autónoma"
+  },
+  {
+    "objectID": "slides.html#conclusiones",
+    "href": "slides.html#conclusiones",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Conclusiones",
+    "text": "Conclusiones\n\nLas mujeres siguen en desventaja, aunque las brechas son menores que en 2008.\nLas tres brechas no se mueven al mismo ritmo.\nEl tipo de hogar es determinante en el riesgo de pobreza."
+  },
+  {
+    "objectID": "slides.html#diferencias-territoriales",
+    "href": "slides.html#diferencias-territoriales",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Diferencias territoriales",
+    "text": "Diferencias territoriales\nTambién es importante remarcar que la pobreza afecta de forma diferente en cada comunidad autónoma del país, siendo la tasa más alta la de Melilla(39.3 %) y las más bajas en País Vasco (9.3 %)."
+  },
+  {
+    "objectID": "slides.html#bibliografía",
+    "href": "slides.html#bibliografía",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "Bibliografía",
+    "text": "Bibliografía\n\n\nInstituto Nacional de Estadística (INE). Encuesta de Condiciones de Vida: riesgo de pobreza por sexo y edad (tabla 9958). [https://www.ine.es/jaxiT3/Tabla.htm?t=9958].\nInstituto Nacional de Estadística (INE). Encuesta de Condiciones de Vida: riesgo de pobreza por tipo de hogar (tabla 9962). [https://www.ine.es/jaxiT3/Tabla.htm?t=9962].\nInstituto Nacional de Estadística (INE).Encuesta de Condiciones de Vida: riesgo de pobreza por comunidades autónomas (tabla 9963). [https://www.ine.es/jaxiT3/Tabla.htm?t=9963].\nEurostat. At-risk-of-poverty rate by poverty threshold, age and sex (ilc_li02). [https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table].\nHernangómez, D. mapSpain: Administrative Boundaries of Spain (paquete de R). [https://ropenspain.github.io/mapSpain/]"
+  },
+  {
+    "objectID": "slides.html#gracias",
+    "href": "slides.html#gracias",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "¡Gracias!",
+    "text": "¡Gracias!"
+  }
+]
