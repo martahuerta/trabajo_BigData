@@ -1,0 +1,21 @@
+
+.portada {
+  text-align: center;
+  margin: 35px auto 45px auto;
+}
+
+.imagen-portada {
+  width: 260px;
+  height: 260px;
+  object-fit: contain;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 25px auto;
+  background-color: white;
+}
+
+.portada h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin-top: 15px;
+}

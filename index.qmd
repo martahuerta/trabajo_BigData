@@ -1,0 +1,26 @@
+---
+title: "Desigualdad de género y riesgo de pobreza en España"
+format:
+  html:
+    toc: false
+    theme: pulse
+    number-sections: false
+---
+
+::: {.portada}
+
+![](imagenes/imagen portada.jpg){.imagen-portada}
+
+## Bienvenidos a nuestro trabajo
+        
+Somos Aitana Briz, Marta Huerta y Aitana Sánchez.
+
+Esta web sirve para presentar el trabajo en equipo para la asignatura "Programación y manejo de datos en la era del Big Data", optativa de GECO en la Facultad de Economía de la Universidad de Valencia.
+
+La web de la asignatura la podréis encontrar [aquí](https://perezp44.github.io/intro-ds-26-27-web/).
+
+A través de este proyecto queremos analizar la relación entre la desigualdad de género y el riesgo de pobreza en España, prestando especial atención a las diferencias existentes entre ambos sexos y a los factores que pueden contribuir a explicar esta situación.
+
+El trabajo puede verse [aquí](trabajo.html) y [aquí](slides.html) podrás encontrar las slides.
+
+:::
