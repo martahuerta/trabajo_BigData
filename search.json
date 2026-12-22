@@ -21,49 +21,6 @@
     "text": "Mostrar / ocultar código\nSys.setenv(VROOM_SHOW_PROGRESS = \"false\")\noptions(readr.show_progress = FALSE, vroom.show_progress = FALSE)\nlibrary(tidyverse)\nlibrary(janitor)\nlibrary(eurostat)\nlibrary(dplyr)\n\n# Colores y tema comunes a todos los gráficos\ncol_sexo &lt;- c(\"Hombres\" = \"#1F77B4\", \"Mujeres\" = \"#C2185B\")\n\ntheme_set(theme_minimal(base_size = 12) +\n            theme(legend.position = \"bottom\",\n                  plot.title = element_text(face = \"bold\")))"
   },
   {
-    "objectID": "trabajo.html#quarto",
-    "href": "trabajo.html#quarto",
-    "title": "trabajo.qmd",
-    "section": "",
-    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org.",
-    "crumbs": [
-      "Inicio",
-      "Análisis"
-    ]
-  },
-  {
-    "objectID": "trabajo.html#running-code",
-    "href": "trabajo.html#running-code",
-    "title": "trabajo.qmd",
-    "section": "2 Running Code",
-    "text": "2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed).",
-    "crumbs": [
-      "Inicio",
-      "Análisis"
-    ]
-  },
-  {
-    "objectID": "SCRIPT FINAL.html",
-    "href": "SCRIPT FINAL.html",
-    "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "",
-    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
-  },
-  {
-    "objectID": "SCRIPT FINAL.html#quarto",
-    "href": "SCRIPT FINAL.html#quarto",
-    "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "",
-    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
-  },
-  {
-    "objectID": "SCRIPT FINAL.html#running-code",
-    "href": "SCRIPT FINAL.html#running-code",
-    "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "2 Running Code",
-    "text": "2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
-  },
-  {
     "objectID": "trabajo.html#fuentes-de-datos",
     "href": "trabajo.html#fuentes-de-datos",
     "title": "Desigualdad de género y riesgo de pobreza en España",
@@ -113,6 +70,27 @@
     "text": "3.5 Pobreza por comunidad autónoma.\n\n\nMostrar / ocultar código\nlibrary(tmap)\ntmap_mode(\"view\")\n\ntm_shape(geo_pob) +\n  tm_polygons(fill = \"valor\",\n              fill.scale = tm_scale_continuous(values = \"brewer.pu_rd\"),\n              fill.legend = tm_legend(title = \"% de población\"),\n              col = \"white\", lwd = 0.5,\n              id = \"ccaa\",\n              popup = tm_popup(vars = c(\"Riesgo de pobreza\" = \"valor\"),\n                               format = tm_label_format(digits = 1, suffix = \" %\"))) +\n  tm_title(paste(\"Tasa de riesgo de pobreza por CCAA,\", year_pob)) +\n  tm_credits(\"INE, ECV\")"
   },
   {
+    "objectID": "SCRIPT FINAL.html",
+    "href": "SCRIPT FINAL.html",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "SCRIPT FINAL.html#quarto",
+    "href": "SCRIPT FINAL.html#quarto",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "",
+    "text": "Quarto enables you to weave together content and executable code into a finished document. To learn more about Quarto see https://quarto.org."
+  },
+  {
+    "objectID": "SCRIPT FINAL.html#running-code",
+    "href": "SCRIPT FINAL.html#running-code",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "2 Running Code",
+    "text": "2 Running Code\nWhen you click the Render button a document will be generated that includes both content and the output of embedded code. You can embed code like this:\n\n1 + 1\n\n[1] 2\n\n\nYou can add options to executable code like this\n\n\n[1] 4\n\n\nThe echo: false option disables the printing of code (only output is displayed)."
+  },
+  {
     "objectID": "slides.html",
     "href": "slides.html",
     "title": "Desigualdad de género y riesgo de pobreza en España",
@@ -123,105 +101,105 @@
     "objectID": "slides.html#introducción",
     "href": "slides.html#introducción",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Introducción",
-    "text": "Introducción\n\nLa pobreza no afecta igual a todos los grupos de la población.\nAnalizamos la relación entre la brecha de género y el riesgo de pobreza en España.\nComparamos con la media europea.\nObjetivo: identificar los grupos con mayor riesgo de pobreza y exclusión social."
+    "section": "",
+    "text": "La pobreza no afecta igual a todos los grupos de la población.\nAnalizamos la relación entre la brecha de género y el riesgo de pobreza en España.\nComparamos con la media europea.\nObjetivo: identificar los grupos con mayor riesgo de pobreza y exclusión social."
   },
   {
     "objectID": "slides.html#datos-y-metodología",
     "href": "slides.html#datos-y-metodología",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Datos y metodología",
-    "text": "Datos y metodología\n\nINE (ECV y tablas de empleo y salarios): pobreza, empleo y salario.\nEurostat (ilc_li02): pobreza en España y UE-27, umbral del 60 % de la mediana.\nPeriodo 2008-2025 (empleo hasta 2023, salarios hasta 2024, UE-27 desde 2013).\nTres brechas: pobreza, empleo y salarial."
+    "section": "2 Datos y metodología",
+    "text": "2 Datos y metodología\n\nINE (ECV y tablas de empleo y salarios): pobreza, empleo y salario.\nEurostat (ilc_li02): pobreza en España y UE-27, umbral del 60 % de la mediana.\nPeriodo 2008-2025 (empleo hasta 2023, salarios hasta 2024, UE-27 desde 2013).\nTres brechas: pobreza, empleo y salarial."
   },
   {
     "objectID": "slides.html#pobreza-por-sexo-españa-y-ue-27",
     "href": "slides.html#pobreza-por-sexo-españa-y-ue-27",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Pobreza por sexo: España y UE-27",
-    "text": "Pobreza por sexo: España y UE-27"
+    "section": "3 Pobreza por sexo: España y UE-27",
+    "text": "3 Pobreza por sexo: España y UE-27"
   },
   {
     "objectID": "slides.html#pobreza-por-sexo-ideas-clave",
     "href": "slides.html#pobreza-por-sexo-ideas-clave",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Pobreza por sexo: ideas clave",
-    "text": "Pobreza por sexo: ideas clave\n\n2008-2012: la brecha se reduce porque empeoran los hombres.\n2013-2016: se invierte, con más riesgo en los hombres.\nDesde 2017 las mujeres vuelven a tener más riesgo: 20,3 % frente a 18,6 % en 2025.\nEspaña está unos 3 puntos por encima de la UE-27 en ambos sexos."
+    "section": "4 Pobreza por sexo: ideas clave",
+    "text": "4 Pobreza por sexo: ideas clave\n\n2008-2012: la brecha se reduce porque empeoran los hombres.\n2013-2016: se invierte, con más riesgo en los hombres.\nDesde 2017 las mujeres vuelven a tener más riesgo: 20,3 % frente a 18,6 % en 2025.\nEspaña está unos 3 puntos por encima de la UE-27 en ambos sexos."
   },
   {
     "objectID": "slides.html#pobreza-por-tipo-de-hogar",
     "href": "slides.html#pobreza-por-tipo-de-hogar",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Pobreza por tipo de hogar",
-    "text": "Pobreza por tipo de hogar"
+    "section": "5 Pobreza por tipo de hogar",
+    "text": "5 Pobreza por tipo de hogar"
   },
   {
     "objectID": "slides.html#tipo-de-hogar-ideas-clave",
     "href": "slides.html#tipo-de-hogar-ideas-clave",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Tipo de hogar: ideas clave",
-    "text": "Tipo de hogar: ideas clave\n\nUn adulto con niños es el grupo más vulnerable: 43,5 % en 2025.\nEstos hogares están encabezados mayoritariamente por mujeres.\nLos hogares sin niños tienen menos riesgo, salvo los unipersonales (25 %)."
+    "section": "6 Tipo de hogar: ideas clave",
+    "text": "6 Tipo de hogar: ideas clave\n\nUn adulto con niños es el grupo más vulnerable: 43,5 % en 2025.\nEstos hogares están encabezados mayoritariamente por mujeres.\nLos hogares sin niños tienen menos riesgo, salvo los unipersonales (25 %)."
   },
   {
     "objectID": "slides.html#brecha-de-empleo",
     "href": "slides.html#brecha-de-empleo",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Brecha de empleo",
-    "text": "Brecha de empleo"
+    "section": "7 Brecha de empleo",
+    "text": "7 Brecha de empleo"
   },
   {
     "objectID": "slides.html#empleo-ideas-clave",
     "href": "slides.html#empleo-ideas-clave",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Empleo: ideas clave",
-    "text": "Empleo: ideas clave\n\nLa brecha pasa de 18,2 pp (2008) a 10,6 pp (2023).\nLa mejora se debe sobre todo a la caída del empleo masculino en la crisis.\nDesde 2015 está prácticamente estancada."
+    "section": "8 Empleo: ideas clave",
+    "text": "8 Empleo: ideas clave\n\nLa brecha pasa de 18,2 pp (2008) a 10,6 pp (2023).\nLa mejora se debe sobre todo a la caída del empleo masculino en la crisis.\nDesde 2015 está prácticamente estancada."
   },
   {
     "objectID": "slides.html#cuánto-se-han-reducido-las-brechas",
     "href": "slides.html#cuánto-se-han-reducido-las-brechas",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "¿Cuánto se han reducido las brechas?",
-    "text": "¿Cuánto se han reducido las brechas?"
+    "section": "9 ¿Cuánto se han reducido las brechas?",
+    "text": "9 ¿Cuánto se han reducido las brechas?"
   },
   {
     "objectID": "slides.html#las-tres-brechas-ideas-clave",
     "href": "slides.html#las-tres-brechas-ideas-clave",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Las tres brechas: ideas clave",
-    "text": "Las tres brechas: ideas clave\n\nSalarial: del 23 % al 16,4 %, sobre todo a partir de 2015.\nEmpleo: 7,6 puntos menos, casi todo durante la crisis.\nPobreza: la más pequeña y la menos estable.\nNinguna ha desaparecido."
+    "section": "10 Las tres brechas: ideas clave",
+    "text": "10 Las tres brechas: ideas clave\n\nSalarial: del 23 % al 16,4 %, sobre todo a partir de 2015.\nEmpleo: 7,6 puntos menos, casi todo durante la crisis.\nPobreza: la más pequeña y la menos estable.\nNinguna ha desaparecido."
   },
   {
     "objectID": "slides.html#pobreza-por-comunidad-autónoma",
     "href": "slides.html#pobreza-por-comunidad-autónoma",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Pobreza por comunidad autónoma",
-    "text": "Pobreza por comunidad autónoma"
-  },
-  {
-    "objectID": "slides.html#conclusiones",
-    "href": "slides.html#conclusiones",
-    "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Conclusiones",
-    "text": "Conclusiones\n\nLas mujeres siguen en desventaja, aunque las brechas son menores que en 2008.\nLas tres brechas no se mueven al mismo ritmo.\nEl tipo de hogar es determinante en el riesgo de pobreza."
+    "section": "11 Pobreza por comunidad autónoma",
+    "text": "11 Pobreza por comunidad autónoma"
   },
   {
     "objectID": "slides.html#diferencias-territoriales",
     "href": "slides.html#diferencias-territoriales",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Diferencias territoriales",
-    "text": "Diferencias territoriales\nTambién es importante remarcar que la pobreza afecta de forma diferente en cada comunidad autónoma del país, siendo la tasa más alta la de Melilla(39.3 %) y las más bajas en País Vasco (9.3 %)."
+    "section": "12 Diferencias territoriales",
+    "text": "12 Diferencias territoriales\nTambién es importante remarcar que la pobreza afecta de forma diferente en cada comunidad autónoma del país, siendo la tasa más alta la de Melilla(39.3 %) y las más bajas en País Vasco (9.3 %)."
+  },
+  {
+    "objectID": "slides.html#conclusiones",
+    "href": "slides.html#conclusiones",
+    "title": "Desigualdad de género y riesgo de pobreza en España",
+    "section": "13 Conclusiones",
+    "text": "13 Conclusiones\n\nLas mujeres siguen en desventaja, aunque las brechas son menores que en 2008.\nLas tres brechas no se mueven al mismo ritmo.\nEl tipo de hogar es determinante en el riesgo de pobreza."
   },
   {
     "objectID": "slides.html#bibliografía",
     "href": "slides.html#bibliografía",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "Bibliografía",
-    "text": "Bibliografía\n\n\nInstituto Nacional de Estadística (INE). Encuesta de Condiciones de Vida: riesgo de pobreza por sexo y edad (tabla 9958). [https://www.ine.es/jaxiT3/Tabla.htm?t=9958].\nInstituto Nacional de Estadística (INE). Encuesta de Condiciones de Vida: riesgo de pobreza por tipo de hogar (tabla 9962). [https://www.ine.es/jaxiT3/Tabla.htm?t=9962].\nInstituto Nacional de Estadística (INE).Encuesta de Condiciones de Vida: riesgo de pobreza por comunidades autónomas (tabla 9963). [https://www.ine.es/jaxiT3/Tabla.htm?t=9963].\nEurostat. At-risk-of-poverty rate by poverty threshold, age and sex (ilc_li02). [https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table].\nHernangómez, D. mapSpain: Administrative Boundaries of Spain (paquete de R). [https://ropenspain.github.io/mapSpain/]"
+    "section": "14 Bibliografía",
+    "text": "14 Bibliografía\n\n\nInstituto Nacional de Estadística (INE). Encuesta de Condiciones de Vida: riesgo de pobreza por sexo y edad (tabla 9958). [https://www.ine.es/jaxiT3/Tabla.htm?t=9958].\nInstituto Nacional de Estadística (INE). Encuesta de Condiciones de Vida: riesgo de pobreza por tipo de hogar (tabla 9962). [https://www.ine.es/jaxiT3/Tabla.htm?t=9962].\nInstituto Nacional de Estadística (INE).Encuesta de Condiciones de Vida: riesgo de pobreza por comunidades autónomas (tabla 9963). [https://www.ine.es/jaxiT3/Tabla.htm?t=9963].\nEurostat. At-risk-of-poverty rate by poverty threshold, age and sex (ilc_li02). [https://ec.europa.eu/eurostat/databrowser/view/ilc_li02/default/table].\nHernangómez, D. mapSpain: Administrative Boundaries of Spain (paquete de R). [https://ropenspain.github.io/mapSpain/]"
   },
   {
     "objectID": "slides.html#gracias",
     "href": "slides.html#gracias",
     "title": "Desigualdad de género y riesgo de pobreza en España",
-    "section": "¡Gracias!",
-    "text": "¡Gracias!"
+    "section": "15 ¡Gracias!",
+    "text": "15 ¡Gracias!"
   }
 ]
